@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -32,19 +32,6 @@
      "Chittagong University of Engineering & Technology (BD)",
      "Bangladesh University of Engineering and Technology (BD)"
     ]
-   },
-   {
-    "title": "Coherent phonon motions and ordered vacancy compound mediated quantum path interference in Cu-poor CuIn x Ga (1 − x) Se 2 (CIGS) with attosecond transient absorption",
-    "date": "2026-09-29",
-    "url": "https://doi.org/10.1103/btyv-jrrx",
-    "cited": 3,
-    "authors": [
-     "Hugo Laurell",
-     "Jonah R. Adelman",
-     "Elizaveta Yakovleva",
-     "Carl Hägglund"
-    ],
-    "institutions": []
    },
    {
     "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
@@ -92,6 +79,22 @@
     "institutions": [
      "Quanzhou Normal University (CN)",
      "Fujian Agriculture and Forestry University (CN)"
+    ]
+   },
+   {
+    "title": "Efficient n–i–p all-perovskite tandem solar cells enabled by interconnection layer engineering",
+    "date": "2026-11-20",
+    "url": "https://doi.org/10.1038/s41467-026-79553-y",
+    "cited": 1,
+    "authors": [
+     "Min Ju Jeong",
+     "Dong Hyun Kim",
+     "Soo Woong Jeon",
+     "Mun Young Woo"
+    ],
+    "institutions": [
+     "Korea University (KR)",
+     "Seoul National University (KR)"
     ]
    }
   ],
@@ -373,7 +376,7 @@
     "title": "Modeling membrane degradation in PEM electrolyzers with Physics-Informed Neural Networks",
     "date": "2026-10-16",
     "url": "https://doi.org/10.1016/j.egyai.2026.100930",
-    "cited": 16,
+    "cited": 17,
     "authors": [
      "Alejandro Polo-Molina",
      "José Portela",
@@ -469,7 +472,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 62,
+    "cited": 63,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -585,6 +588,19 @@
     ]
    },
    {
+    "title": "Cooperation, Conflict and Constrained Convergence in European Fusion Research: An Oral History Perspective",
+    "date": "2026-11-27",
+    "url": "https://doi.org/10.1007/s00016-026-00361-4",
+    "cited": 0,
+    "authors": [
+     "Adele La Rana"
+    ],
+    "institutions": [
+     "Istituto Nazionale di Fisica Nucleare, Sezione di Roma I (IT)",
+     "Sapienza University of Rome (IT)"
+    ]
+   },
+   {
     "title": "Failing great expectations: Systemic assessment of the technological and economic viability of commercial fusion undertakings",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1016/j.erss.2026.105073",
@@ -625,16 +641,6 @@
      "Princeton University (US)",
      "Princeton Plasma Physics Laboratory (US)"
     ]
-   },
-   {
-    "title": "Experimetal Plasma Confinement in Thermonuclear Fusion Reactors",
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.55041/ijsrem68676",
-    "cited": 0,
-    "authors": [
-     "Dhruv"
-    ],
-    "institutions": []
    }
   ]
  }
