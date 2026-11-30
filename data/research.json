@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -218,6 +218,22 @@
     ]
    },
    {
+    "title": "Synergistic pre-carbonization and annealing strategy toward high yield fulvic acid-based micro-mesoporous carbon for high-voltage EDLCs",
+    "date": "2026-10-01",
+    "url": "https://doi.org/10.1016/j.indcrop.2026.124502",
+    "cited": 3,
+    "authors": [
+     "Panpan Chang",
+     "Hongxiu Chen",
+     "Zejia Chen",
+     "Jinshi Dong"
+    ],
+    "institutions": [
+     "Guangxi University of Science and Technology (CN)",
+     "Central South University (CN)"
+    ]
+   },
+   {
     "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
     "date": "2026-10-22",
     "url": "https://doi.org/10.1021/acsomega.6c05538",
@@ -269,24 +285,6 @@
      "University of Coimbra (PT)",
      "University of Maribor (SI)",
      "University of Leeds (GB)"
-    ]
-   },
-   {
-    "title": "Cationic chain-anchored monolayer enables wide-temperature composite polymer electrolytes for lithium-metal batteries",
-    "date": "2026-10-02",
-    "url": "https://doi.org/10.1038/s41467-026-78048-0",
-    "cited": 2,
-    "authors": [
-     "Qimin Peng",
-     "Yong Chen",
-     "Jiajun Gong",
-     "Haojie Xu"
-    ],
-    "institutions": [
-     "State Key Laboratory of Chemical Resource Engineering (CN)",
-     "Beijing University of Chemical Technology (CN)",
-     "University of Technology Sydney (AU)",
-     "Bar-Ilan University (IL)"
     ]
    }
   ],
