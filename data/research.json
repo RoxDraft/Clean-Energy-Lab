@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -34,6 +34,24 @@
     ]
    },
    {
+    "title": "Coherent Phonon Motions and Ordered Vacancy Compound Mediated Quantum Path Interference in Cu-Poor CuIn x Ga (1 − x) Se 2 (CIGS) with Attosecond Transient Absorption",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.1103/btyv-jrrx",
+    "cited": 3,
+    "authors": [
+     "Hugo Laurell",
+     "Jonah R. Adelman",
+     "Elizaveta Yakovleva",
+     "Carl Hägglund"
+    ],
+    "institutions": [
+     "Lawrence Berkeley National Laboratory (US)",
+     "Lund University (SE)",
+     "University of California System (US)",
+     "Uppsala University (SE)"
+    ]
+   },
+   {
     "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
     "date": "2026-10-27",
     "url": "https://doi.org/10.1039/d6fd00030d",
@@ -41,7 +59,7 @@
     "authors": [
      "Diego Valero Garzón",
      "Lauri Himanen",
-     "Luisa Andrade",
+     "Luísa Andrade",
      "Sascha Sadewasser"
     ],
     "institutions": [
@@ -80,22 +98,6 @@
      "Quanzhou Normal University (CN)",
      "Fujian Agriculture and Forestry University (CN)"
     ]
-   },
-   {
-    "title": "Efficient n–i–p all-perovskite tandem solar cells enabled by interconnection layer engineering",
-    "date": "2026-11-20",
-    "url": "https://doi.org/10.1038/s41467-026-79553-y",
-    "cited": 1,
-    "authors": [
-     "Min Ju Jeong",
-     "Dong Hyun Kim",
-     "Soo Woong Jeon",
-     "Mun Young Woo"
-    ],
-    "institutions": [
-     "Korea University (KR)",
-     "Seoul National University (KR)"
-    ]
    }
   ],
   "wind": [
@@ -125,20 +127,19 @@
     ]
    },
    {
-    "title": "Trade-offs between cost efficiency and import dependence in the green industrial transition",
-    "date": "2026-10-01",
-    "url": "https://doi.org/10.1016/j.crsus.2026.100871",
-    "cited": 5,
+    "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.5194/wes-11-4443-2026",
+    "cited": 4,
     "authors": [
-     "Antonia Seibold",
-     "Fabian Neumann",
-     "Falko Ueckerdt",
-     "Tom Brown"
+     "Frauke Theuer",
+     "Janna Kristina Seifert",
+     "Jörge Schneemann",
+     "Martin Kühn"
     ],
     "institutions": [
-     "Technische Universität Berlin (DE)",
-     "Interdisciplinary Transformation University Austria (AT)",
-     "Potsdam Institute for Climate Impact Research (DE)"
+     "Carl von Ossietzky Universität Oldenburg (DE)",
+     "ForWind Zentrum für Windenergieforschung (DE)"
     ]
    },
    {
@@ -173,9 +174,9 @@
     "cited": 3,
     "authors": [
      "Batuhan Hangun",
-     "Onder Eyecioglu",
+     "Önder Eyecioğlu",
      "Mehar Ali",
-     "Oguz Altun"
+     "Oğuz Altun"
     ],
     "institutions": [
      "Yıldız Technical University (TR)",
@@ -215,22 +216,6 @@
      "Advanced Institute for Materials Research, Tohoku University (JP)",
      "National University of Singapore (SG)",
      "University at Buffalo, State University of New York (US)"
-    ]
-   },
-   {
-    "title": "Synergistic pre-carbonization and annealing strategy toward high yield fulvic acid-based micro-mesoporous carbon for high-voltage EDLCs",
-    "date": "2026-10-01",
-    "url": "https://doi.org/10.1016/j.indcrop.2026.124502",
-    "cited": 3,
-    "authors": [
-     "Panpan Chang",
-     "Hongxiu Chen",
-     "Zejia Chen",
-     "Jinshi Dong"
-    ],
-    "institutions": [
-     "Guangxi University of Science and Technology (CN)",
-     "Central South University (CN)"
     ]
    },
    {
@@ -286,29 +271,32 @@
      "University of Maribor (SI)",
      "University of Leeds (GB)"
     ]
+   },
+   {
+    "title": "Cationic chain-anchored monolayer enables wide-temperature composite polymer electrolytes for lithium-metal batteries",
+    "date": "2026-10-02",
+    "url": "https://doi.org/10.1038/s41467-026-78048-0",
+    "cited": 2,
+    "authors": [
+     "Qimin Peng",
+     "Yong Chen",
+     "Jiajun Gong",
+     "Haojie Xu"
+    ],
+    "institutions": [
+     "State Key Laboratory of Chemical Resource Engineering (CN)",
+     "Beijing University of Chemical Technology (CN)",
+     "University of Technology Sydney (AU)",
+     "Bar-Ilan University (IL)"
+    ]
    }
   ],
   "geothermal": [
    {
-    "title": "Toward a future space-based, highly scalable AI infrastructure system design",
-    "date": "2026-10-01",
-    "url": "https://doi.org/10.1016/j.joule.2026.102678",
-    "cited": 61,
-    "authors": [
-     "Blaise Agüera y Arcas",
-     "Travis Roland Beals",
-     "Maria Biggs",
-     "Jessica V. Bloom"
-    ],
-    "institutions": [
-     "Google (United States) (US)"
-    ]
-   },
-   {
     "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1145/3803798",
-    "cited": 55,
+    "cited": 57,
     "authors": [
      "Sihyeong Park",
      "Sungryeol Jeon",
@@ -331,6 +319,18 @@
     ],
     "institutions": [
      "Universidade da Coruña (ES)"
+    ]
+   },
+   {
+    "title": "Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.1007/s11222-026-11055-9",
+    "cited": 11,
+    "authors": [
+     "Jan-Ole Koslik"
+    ],
+    "institutions": [
+     "Bielefeld University (DE)"
     ]
    },
    {
@@ -420,21 +420,6 @@
     ]
    },
    {
-    "title": "Optimization under uncertainty for energy infrastructure planning: A synthesis of methods, tools, and open challenges",
-    "date": "2026-10-01",
-    "url": "https://doi.org/10.1016/j.ejor.2026.10.008",
-    "cited": 4,
-    "authors": [
-     "Rahman Khorramfar",
-     "Aron Brenner",
-     "Lara Booth",
-     "Ana Rivera"
-    ],
-    "institutions": [
-     "Massachusetts Institute of Technology (US)"
-    ]
-   },
-   {
     "title": "A New Analytical Framework for Industrial Hydrogen Emissions Quantification: Validation and First Results",
     "date": "2026-11-23",
     "url": "https://doi.org/10.1021/acsestair.6c00217",
@@ -463,6 +448,22 @@
     "institutions": [
      "Zhejiang Sci-Tech University (CN)"
     ]
+   },
+   {
+    "title": "Modeling Ostwald ripening dynamics in porous microstructures",
+    "date": "2026-11-09",
+    "url": "https://doi.org/10.1016/j.jcp.2026.115570",
+    "cited": 2,
+    "authors": [
+     "Md Zahidul Islam Laku",
+     "Mohammad Salehpour",
+     "Tian Lan",
+     "Benzhong Zhao"
+    ],
+    "institutions": [
+     "Pennsylvania State University (US)",
+     "McMaster University (CA)"
+    ]
    }
   ],
   "nuclear": [
@@ -470,7 +471,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 63,
+    "cited": 64,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -510,6 +511,19 @@
     ]
    },
    {
+    "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
+    "date": "2026-11-18",
+    "url": "https://doi.org/10.1016/j.jcp.2026.115595",
+    "cited": 6,
+    "authors": [
+     "Junyi Wu",
+     "Guang Lin"
+    ],
+    "institutions": [
+     "Purdue University West Lafayette (US)"
+    ]
+   },
+   {
     "title": "Predictions of modular symmetry fixed points on neutrino masses, mixing, and leptogenesis",
     "date": "2026-10-28",
     "url": "https://doi.org/10.1103/dw9z-cn33",
@@ -537,19 +551,6 @@
      "Karlsruhe Institute of Technology (DE)",
      "University of Zurich (CH)"
     ]
-   },
-   {
-    "title": "New wine, old bottles? Effective strategies of new GenAI firms",
-    "date": "2026-10-12",
-    "url": "https://doi.org/10.1002/sej.70056",
-    "cited": 6,
-    "authors": [
-     "Kathleen M. Eisenhardt",
-     "Xilan Zhang"
-    ],
-    "institutions": [
-     "Stanford University (US)"
-    ]
    }
   ],
   "fusion": [
@@ -565,24 +566,6 @@
      "National Natural Science Foundation of China (CN)",
      "Fudan University (CN)",
      "East China Normal University (CN)"
-    ]
-   },
-   {
-    "title": "DustNET: Enabling machine learning and AI models of dusty plasmas",
-    "date": "2026-10-01",
-    "url": "https://doi.org/10.1063/5.0337599",
-    "cited": 1,
-    "authors": [
-     "Wang, Zhehui (Los Alamos, NM); Barnes, Cris W. (Santa Fe, NM)",
-     "Justin Burton",
-     "Niklas Dormagen",
-     "Cheng-Ran Du"
-    ],
-    "institutions": [
-     "Los Alamos National Laboratory (US)",
-     "Emory University (US)",
-     "Justus-Liebig-Universität Gießen (DE)",
-     "Technische Hochschule Mittelhessen (DE)"
     ]
    },
    {
@@ -611,19 +594,6 @@
     ]
    },
    {
-    "title": "Critical review of forced-flow cooling technologies for fusion breeding blankets and primary heat transfer systems",
-    "date": "2026-11-06",
-    "url": "https://doi.org/10.1016/j.nxener.2026.101173",
-    "cited": 0,
-    "authors": [
-     "Bonsa Reta Mosisa",
-     "Davannendran Chandran"
-    ],
-    "institutions": [
-     "Universiti Teknologi Petronas (MY)"
-    ]
-   },
-   {
     "title": "Critical mineral supply chain readiness for commercial fusion energy: A framework with applications to the ARC and EU-DEMO tokamaks",
     "date": "2026-11-01",
     "url": "https://doi.org/10.1016/j.resourpol.2026.106084",
@@ -638,6 +608,31 @@
      "Colorado School of Mines (US)",
      "Princeton University (US)",
      "Princeton Plasma Physics Laboratory (US)"
+    ]
+   },
+   {
+    "title": "Experimetal Plasma Confinement in Thermonuclear Fusion Reactors",
+    "date": "2026-11-01",
+    "url": "https://doi.org/10.55041/ijsrem68676",
+    "cited": 0,
+    "authors": [
+     "Dhruv"
+    ],
+    "institutions": []
+   },
+   {
+    "title": "Progress in reactor-core fusion technologies presented at the 30th IAEA Fusion Energy Conference 2025",
+    "date": "2026-10-30",
+    "url": "https://doi.org/10.1088/1741-4326/aeabb6",
+    "cited": 0,
+    "authors": [
+     "Jiming Chen",
+     "Jianbao Wang",
+     "Qixiang Cao",
+     "Qixiang Cao"
+    ],
+    "institutions": [
+     "Southwestern Institute of Physics (CN)"
     ]
    }
   ]
