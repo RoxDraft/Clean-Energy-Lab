@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -127,6 +127,18 @@
     ]
    },
    {
+    "title": "Implementing Bow-tie analysis to assess the main concerns regarding biodiversity change in European Seas",
+    "date": "2026-10-14",
+    "url": "https://doi.org/10.3897/rio.12.e202204",
+    "cited": 5,
+    "authors": [
+     "Anita Franco",
+     "Katie Smyth",
+     "Michael Elliott"
+    ],
+    "institutions": []
+   },
+   {
     "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
     "date": "2026-11-30",
     "url": "https://doi.org/10.5194/wes-11-4443-2026",
@@ -141,18 +153,6 @@
      "Carl von Ossietzky Universität Oldenburg (DE)",
      "ForWind Zentrum für Windenergieforschung (DE)"
     ]
-   },
-   {
-    "title": "Implementing Bow-tie analysis to assess the main concerns regarding biodiversity change in European Seas",
-    "date": "2026-10-14",
-    "url": "https://doi.org/10.3897/rio.12.e202204",
-    "cited": 4,
-    "authors": [
-     "Anita Franco",
-     "Katie Smyth",
-     "Michael Elliott"
-    ],
-    "institutions": []
    },
    {
     "title": "Fatigue crack growth in elastomers for leading-edge erosion protection of wind turbine blades",
@@ -273,21 +273,21 @@
     ]
    },
    {
-    "title": "Cationic chain-anchored monolayer enables wide-temperature composite polymer electrolytes for lithium-metal batteries",
-    "date": "2026-10-02",
-    "url": "https://doi.org/10.1038/s41467-026-78048-0",
-    "cited": 2,
+    "title": "Enhanced Multi-criteria Decision-making Framework for Hybrid Super-capacitor Selection in Electric Vehicles using FWZIC and Fuzzy MULTIMOORA",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.22266/ijies2026.1130.51",
+    "cited": 1,
     "authors": [
-     "Qimin Peng",
-     "Yong Chen",
-     "Jiajun Gong",
-     "Haojie Xu"
+     "Omar S. Alhadithi",
+     "Lukman Audah",
+     "Mohammed A. Alhartomi",
+     "Mustafa Maad Hamdi"
     ],
     "institutions": [
-     "State Key Laboratory of Chemical Resource Engineering (CN)",
-     "Beijing University of Chemical Technology (CN)",
-     "University of Technology Sydney (AU)",
-     "Bar-Ilan University (IL)"
+     "Tun Hussein Onn University of Malaysia (MY)",
+     "University of Tabuk (SA)",
+     "University of Anbar (IQ)",
+     "Jamhuriya University of Science and Technology (SO)"
     ]
    }
   ],
@@ -296,7 +296,7 @@
     "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1145/3803798",
-    "cited": 57,
+    "cited": 58,
     "authors": [
      "Sihyeong Park",
      "Sungryeol Jeon",
@@ -420,6 +420,20 @@
     ]
    },
    {
+    "title": "Pt-Modified CoFe Alloy Electrode Enables Ampere-Level Coproduction of Acetate and Hydrogen",
+    "date": "2026-10-15",
+    "url": "https://doi.org/10.1021/acssuschemeng.6c08560",
+    "cited": 4,
+    "authors": [
+     "Cheng Lai",
+     "Khalfan Abrahman Khamis",
+     "Pengzuo Chen"
+    ],
+    "institutions": [
+     "Zhejiang Sci-Tech University (CN)"
+    ]
+   },
+   {
     "title": "A New Analytical Framework for Industrial Hydrogen Emissions Quantification: Validation and First Results",
     "date": "2026-11-23",
     "url": "https://doi.org/10.1021/acsestair.6c00217",
@@ -433,20 +447,6 @@
     "institutions": [
      "Equinor (Norway) (NO)",
      "University of Oslo (NO)"
-    ]
-   },
-   {
-    "title": "Pt-Modified CoFe Alloy Electrode Enables Ampere-Level Coproduction of Acetate and Hydrogen",
-    "date": "2026-10-15",
-    "url": "https://doi.org/10.1021/acssuschemeng.6c08560",
-    "cited": 3,
-    "authors": [
-     "Cheng Lai",
-     "Khalfan Abrahman Khamis",
-     "Pengzuo Chen"
-    ],
-    "institutions": [
-     "Zhejiang Sci-Tech University (CN)"
     ]
    },
    {
@@ -511,6 +511,24 @@
     ]
    },
    {
+    "title": "Predictions of modular symmetry fixed points on neutrino masses, mixing, and leptogenesis",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1103/dw9z-cn33",
+    "cited": 6,
+    "authors": [
+     "Priya",
+     "B. C. Chauhan",
+     "Deepak Kumar",
+     "Takaaki Nomura"
+    ],
+    "institutions": [
+     "Central University of Himachal Pradesh (IN)",
+     "Indian Institute of Science Education and Research Berhampur (IN)",
+     "University of Coimbra (PT)",
+     "Sichuan University (CN)"
+    ]
+   },
+   {
     "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
     "date": "2026-11-18",
     "url": "https://doi.org/10.1016/j.jcp.2026.115595",
@@ -524,32 +542,21 @@
     ]
    },
    {
-    "title": "Predictions of modular symmetry fixed points on neutrino masses, mixing, and leptogenesis",
-    "date": "2026-10-28",
-    "url": "https://doi.org/10.1103/dw9z-cn33",
+    "title": "An A4-symmetric double seesaw for neutrino masses and mixing in light of JUNO results",
+    "date": "2026-11-05",
+    "url": "https://doi.org/10.1007/jhep11(2026)045",
     "cited": 6,
     "authors": [
-     "Priya",
-     "B. C. Chauhan",
-     "Deepak Kumar",
-     "Takaaki Nomura"
-    ],
-    "institutions": []
-   },
-   {
-    "title": "Silyl Chloroalkenyl and Alkynyl Sulfur Pentafluorides as Versatile Reagents to Access Fundamental SF5 Building Blocks",
-    "date": "2026-10-13",
-    "url": "https://doi.org/10.1021/acsorginorgau.6c00084",
-    "cited": 6,
-    "authors": [
-     "Philipp Bohn",
-     "Richard Kraus",
-     "Lujie Xu",
-     "Sharon Pinus"
+     "Swaraj Kumar Nanda",
+     "Maibam Ricky Devi",
+     "Chandini Dash",
+     "R. N. Panda"
     ],
     "institutions": [
-     "Karlsruhe Institute of Technology (DE)",
-     "University of Zurich (CH)"
+     "Siksha O Anusandhan University (IN)",
+     "Gauhati University (IN)",
+     "Utkal University (IN)",
+     "Indian Institute of Technology Bhilai (IN)"
     ]
    }
   ],
@@ -569,6 +576,43 @@
     ]
    },
    {
+    "title": "A Quasi-Isodynamic Stellarator Power Plant with Steady-State Energy Balance and a Helium-Ash Exhaust Budget",
+    "date": "2026-11-12",
+    "url": "https://doi.org/10.5281/zenodo.24159826",
+    "cited": 1,
+    "authors": [
+     "William Alexander Aldred"
+    ],
+    "institutions": []
+   },
+   {
+    "title": "A Levitated Dipole Fusion Reactor: Inward Pinch Fuelling, Pressure Profile and Steady Power Balance",
+    "date": "2026-11-12",
+    "url": "https://doi.org/10.5281/zenodo.24159641",
+    "cited": 1,
+    "authors": [
+     "William Alexander Aldred"
+    ],
+    "institutions": []
+   },
+   {
+    "title": "A stochastic assessment of projected future fusion power costs",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.isci.2026.118318",
+    "cited": 0,
+    "authors": [
+     "Stefania Böhnlein",
+     "Fanny Böse",
+     "Christian von Hirschhausen",
+     "Claudia Kemfert"
+    ],
+    "institutions": [
+     "Technische Universität Berlin (DE)",
+     "German Institute for Economic Research (DE)",
+     "Leuphana University of Lüneburg (DE)"
+    ]
+   },
+   {
     "title": "Cooperation, Conflict and Constrained Convergence in European Fusion Research: An Oral History Perspective",
     "date": "2026-11-27",
     "url": "https://doi.org/10.1007/s00016-026-00361-4",
@@ -582,58 +626,14 @@
     ]
    },
    {
-    "title": "Failing great expectations: Systemic assessment of the technological and economic viability of commercial fusion undertakings",
-    "date": "2026-11-12",
-    "url": "https://doi.org/10.1016/j.erss.2026.105073",
+    "title": "Proof of Global Smoothness for the 3D Incompressible Navier–Stokes Equations: The Frohmanian Symplectic Tether Theorem (near-identical copy)",
+    "date": "2026-11-13",
+    "url": "https://doi.org/10.5281/zenodo.24190361",
     "cited": 0,
     "authors": [
-     "Sven Linow"
-    ],
-    "institutions": [
-     "Darmstadt University of Applied Sciences (DE)"
-    ]
-   },
-   {
-    "title": "Critical mineral supply chain readiness for commercial fusion energy: A framework with applications to the ARC and EU-DEMO tokamaks",
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.1016/j.resourpol.2026.106084",
-    "cited": 0,
-    "authors": [
-     "Jenifer C. Shafer",
-     "A. Diallo",
-     "Macdonald Amoah",
-     "Morgan Bazilian"
-    ],
-    "institutions": [
-     "Colorado School of Mines (US)",
-     "Princeton University (US)",
-     "Princeton Plasma Physics Laboratory (US)"
-    ]
-   },
-   {
-    "title": "Experimetal Plasma Confinement in Thermonuclear Fusion Reactors",
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.55041/ijsrem68676",
-    "cited": 0,
-    "authors": [
-     "Dhruv"
+     "Benjamin Frohman"
     ],
     "institutions": []
-   },
-   {
-    "title": "Progress in reactor-core fusion technologies presented at the 30th IAEA Fusion Energy Conference 2025",
-    "date": "2026-10-30",
-    "url": "https://doi.org/10.1088/1741-4326/aeabb6",
-    "cited": 0,
-    "authors": [
-     "Jiming Chen",
-     "Jianbao Wang",
-     "Qixiang Cao",
-     "Qixiang Cao"
-    ],
-    "institutions": [
-     "Southwestern Institute of Physics (CN)"
-    ]
    }
   ]
  }
