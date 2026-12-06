@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -64,35 +64,33 @@
     ]
    },
    {
-    "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
-    "date": "2026-10-27",
-    "url": "https://doi.org/10.1039/d6fd00030d",
+    "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+    "date": "2026-11-25",
+    "url": "https://doi.org/10.1039/d6na00570e",
     "cited": 2,
     "authors": [
-     "Diego Valero Garzón",
-     "Lauri Himanen",
-     "Luísa Andrade",
-     "Sascha Sadewasser"
+     "Arpan Sur",
+     "K. Nath",
+     "Ahmed Zubair"
     ],
     "institutions": [
-     "Universidade do Porto (PT)",
-     "International Iberian Nanotechnology Laboratory (PT)",
-     "Humboldt-Universität zu Berlin (DE)"
+     "Bangladesh University of Engineering and Technology (BD)",
+     "Chittagong University of Engineering & Technology (BD)"
     ]
    },
    {
-    "title": "On the possibility of hybrid chalcogenide perovskite photovoltaics",
-    "date": "2026-10-27",
-    "url": "https://doi.org/10.1039/d6fd00025h",
+    "title": "Toward Stable and Sustainable Perovskite Solar Cells: Degradation Pathways, Mitigation Strategies, and a Roadmap for Next‐Generation Photovoltaics",
+    "date": "2026-11-01",
+    "url": "https://doi.org/10.1002/cnma.70398",
     "cited": 2,
     "authors": [
-     "Ruiqi Wu",
-     "JJ Acton",
-     "Shirui Wang",
-     "Alex M. Ganose"
+     "Shama Rafiq",
+     "Nimra Sultan",
+     "Muhammad Ramzan Saeed Ashraf Janjua"
     ],
     "institutions": [
-     "Imperial College London (GB)"
+     "Government College University, Faisalabad (PK)",
+     "Gwangju Institute of Science and Technology (KR)"
     ]
    }
   ],
@@ -199,6 +197,24 @@
     "institutions": []
    },
    {
+    "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
+    "date": "2026-10-22",
+    "url": "https://doi.org/10.1021/acsomega.6c05538",
+    "cited": 3,
+    "authors": [
+     "Dongyu Chen",
+     "Théo Tacail",
+     "Yuki MARK",
+     "François Oberhänsli"
+    ],
+    "institutions": [
+     "International Atomic Energy Agency (AT)",
+     "Sorbonne Université (FR)",
+     "International Atomic Energy Agency (IT)",
+     "California Institute of Technology (US)"
+    ]
+   },
+   {
     "title": "Breaking Bottlenecks in Solid Electrolyte Discovery With Large Artificial Intelligence Models",
     "date": "2026-10-13",
     "url": "https://doi.org/10.1002/adma.75354",
@@ -214,24 +230,6 @@
      "Advanced Institute for Materials Research, Tohoku University (JP)",
      "National University of Singapore (SG)",
      "University at Buffalo, State University of New York (US)"
-    ]
-   },
-   {
-    "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
-    "date": "2026-10-22",
-    "url": "https://doi.org/10.1021/acsomega.6c05538",
-    "cited": 2,
-    "authors": [
-     "Dongyu Chen",
-     "Théo Tacail",
-     "Yuki MARK",
-     "François Oberhänsli"
-    ],
-    "institutions": [
-     "International Atomic Energy Agency (AT)",
-     "Sorbonne Université (FR)",
-     "International Atomic Energy Agency (IT)",
-     "California Institute of Technology (US)"
     ]
    },
    {
@@ -271,18 +269,18 @@
     ]
    },
    {
-    "title": "Interfacial engineering of NaFePO 4 /Na 2 FePO 4 F heterostructure cathode with enhanced kinetics for high-performance sodium-ion batteries",
-    "date": "2026-11-30",
-    "url": "https://doi.org/10.26599/nr.2026.94908999",
+    "title": "Computational Discovery of Cathode Materials for Rechargeable Aqueous Zinc-Ion Batteries",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c01593",
     "cited": 1,
     "authors": [
-     "Biao-Yang Li",
-     "Lu-Lu Zhang",
-     "Ze‐Rong Deng",
-     "Yu-Jie Su"
+     "Caio M. Miliante",
+     "Yuzhen Deng",
+     "Brian D. Adams",
+     "Drew Higgins"
     ],
     "institutions": [
-     "China Three Gorges University (CN)"
+     "McMaster University (CA)"
     ]
    }
   ],
@@ -385,7 +383,7 @@
     "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1021/acscatal.6c05402",
-    "cited": 8,
+    "cited": 10,
     "authors": [
      "Andrew Jark-Wah Wong",
      "Barbara Sumić",
