@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -99,7 +99,7 @@
     "title": "A Cyber Risk Quantification and Governance Architecture for Critical Infrastructure: From Posture Measurement to Executive Reporting",
     "date": "2026-10-12",
     "url": "https://doi.org/10.56201/ijcsmt.vol.11.no12.2025.pg232.293",
-    "cited": 19,
+    "cited": 20,
     "authors": [
      "Mayokun Philips Adegbite"
     ],
@@ -192,7 +192,7 @@
      "Yuhan Wu",
      "Xiaopeng Li",
      "Siyu Huzhang",
-     "Jiahuan Shi"
+     "Juhua Luo"
     ],
     "institutions": []
    },
@@ -280,7 +280,8 @@
      "Drew Higgins"
     ],
     "institutions": [
-     "McMaster University (CA)"
+     "McMaster University (CA)",
+     "Salient Energy (Canada) (CA)"
     ]
    }
   ],
@@ -492,7 +493,7 @@
     "title": "Exploring the sustainable scaling of AI dilemma: a projective study of corporations’ AI environmental impacts",
     "date": "2026-11-05",
     "url": "https://doi.org/10.1038/s41598-026-77711-2",
-    "cited": 24,
+    "cited": 25,
     "authors": [
      "Clément Desroches",
      "Martin Chauvin",
@@ -555,20 +556,6 @@
   ],
   "fusion": [
    {
-    "title": "Frontier questions and emerging directions in nuclear science and technology",
-    "date": "2026-10-07",
-    "url": "https://doi.org/10.1007/s41365-026-02049-3",
-    "cited": 4,
-    "authors": [
-     "Y. G."
-    ],
-    "institutions": [
-     "National Natural Science Foundation of China (CN)",
-     "Fudan University (CN)",
-     "East China Normal University (CN)"
-    ]
-   },
-   {
     "title": "A Quasi-Isodynamic Stellarator Power Plant with Steady-State Energy Balance and a Helium-Ash Exhaust Budget",
     "date": "2026-11-12",
     "url": "https://doi.org/10.5281/zenodo.24159826",
@@ -627,6 +614,16 @@
      "Istituto Nazionale di Fisica Nucleare, Sezione di Roma I (IT)",
      "Sapienza University of Rome (IT)"
     ]
+   },
+   {
+    "title": "Proof of Global Smoothness for the 3D Incompressible Navier–Stokes Equations: The Frohmanian Symplectic Tether Theorem (near-identical copy)",
+    "date": "2026-11-13",
+    "url": "https://doi.org/10.5281/zenodo.24190361",
+    "cited": 0,
+    "authors": [
+     "Benjamin Frohman"
+    ],
+    "institutions": []
    }
   ]
  }
