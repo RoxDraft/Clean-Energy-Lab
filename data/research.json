@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -384,7 +384,7 @@
     "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1021/acscatal.6c05402",
-    "cited": 10,
+    "cited": 11,
     "authors": [
      "Andrew Jark-Wah Wong",
      "Barbara Sumić",
