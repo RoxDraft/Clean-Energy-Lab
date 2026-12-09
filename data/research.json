@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -79,18 +79,21 @@
     ]
    },
    {
-    "title": "Toward Stable and Sustainable Perovskite Solar Cells: Degradation Pathways, Mitigation Strategies, and a Roadmap for Next‐Generation Photovoltaics",
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.1002/cnma.70398",
+    "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
+    "date": "2026-11-04",
+    "url": "https://doi.org/10.1038/s41586-026-11226-8",
     "cited": 2,
     "authors": [
-     "Shama Rafiq",
-     "Nimra Sultan",
-     "Muhammad Ramzan Saeed Ashraf Janjua"
+     "Zheng Fang",
+     "Zhijie Rao",
+     "Chongtao Liu",
+     "Lei Ding"
     ],
     "institutions": [
-     "Government College University, Faisalabad (PK)",
-     "Gwangju Institute of Science and Technology (KR)"
+     "Soochow University (CN)",
+     "Northwestern Polytechnical University (CN)",
+     "Hong Kong Polytechnic University (HK)",
+     "CNPC Tubular Goods Research Institute (China) (CN)"
     ]
    }
   ],
@@ -151,19 +154,6 @@
     ]
    },
    {
-    "title": "Fatigue crack growth in elastomers for leading-edge erosion protection of wind turbine blades",
-    "date": "2026-10-09",
-    "url": "https://doi.org/10.5194/wes-11-3803-2026",
-    "cited": 4,
-    "authors": [
-     "Jakob Ilsted Bech",
-     "JF Simon"
-    ],
-    "institutions": [
-     "Technical University of Denmark (DK)"
-    ]
-   },
-   {
     "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
     "date": "2026-11-09",
     "url": "https://doi.org/10.1007/s11128-026-05387-8",
@@ -179,6 +169,22 @@
      "Bolu Abant İzzet Baysal University (TR)",
      "Information Technology University (PK)",
      "Gazi University (TR)"
+    ]
+   },
+   {
+    "title": "Green Light for Change? Germany's Traffic Light Coalition and Energy Policy in Challenging Times",
+    "date": "2026-10-29",
+    "url": "https://doi.org/10.1080/09644008.2026.2750291",
+    "cited": 3,
+    "authors": [
+     "Christin Heinz-Fischer",
+     "Chantal Sullivan-Thomsett",
+     "Jale Tosun"
+    ],
+    "institutions": [
+     "Heidelberg University (DE)",
+     "University of East Anglia (GB)",
+     "University of Oslo (NO)"
     ]
    }
   ],
@@ -251,21 +257,20 @@
     ]
    },
    {
-    "title": "Durable and robust macroscale superlubricity on engineering steel enabled by nitrogen-doped graphene nanosheets",
-    "date": "2026-10-09",
-    "url": "https://doi.org/10.1016/j.carbon.2026.122200",
-    "cited": 2,
+    "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6mr00059b",
+    "cited": 1,
     "authors": [
-     "Irfan Nadeem",
-     "Talha Bin Yaqub",
-     "Matjaž Finšgar",
-     "Parveen Kumar"
+     "Tyler M. Roy",
+     "Emily A. Morgan",
+     "Sharon K. Gray",
+     "Russell Lee Leonard"
     ],
     "institutions": [
-     "University of Ljubljana (SI)",
-     "University of Coimbra (PT)",
-     "University of Maribor (SI)",
-     "University of Leeds (GB)"
+     "University of Tennessee System (US)",
+     "University of Tennessee at Knoxville (US)",
+     "Marshall Space Flight Center (US)"
     ]
    },
    {
@@ -396,24 +401,6 @@
     ]
    },
    {
-    "title": "Roadmap on solar energy plasmonics",
-    "date": "2026-10-09",
-    "url": "https://doi.org/10.1088/2399-1984/ae642d",
-    "cited": 5,
-    "authors": [
-     "Anthony Centeno",
-     "Hala Jarallah El-Khozondar",
-     "Alessandro Alabastri",
-     "Xingda An"
-    ],
-    "institutions": [
-     "University of Glasgow (GB)",
-     "Islamic University of Gaza (PS)",
-     "Imperial College London (GB)",
-     "Rice University (US)"
-    ]
-   },
-   {
     "title": "Pt-Modified CoFe Alloy Electrode Enables Ampere-Level Coproduction of Acetate and Hydrogen",
     "date": "2026-10-15",
     "url": "https://doi.org/10.1021/acssuschemeng.6c08560",
@@ -458,6 +445,22 @@
      "Pennsylvania State University (US)",
      "McMaster University (CA)"
     ]
+   },
+   {
+    "title": "Engineering 1T‐MoS 2 ‐Integrated Bimetallic Sulfide Heterostructure on Nickel Foam for Enhanced Alkaline Water/Seawater Splitting",
+    "date": "2026-10-24",
+    "url": "https://doi.org/10.1002/rar2.70636",
+    "cited": 2,
+    "authors": [
+     "Zijian Zhao",
+     "Huiling Zhou",
+     "Yanxin Qiao",
+     "Chunfeng Meng"
+    ],
+    "institutions": [
+     "Jiangsu University of Science and Technology (CN)",
+     "PLA Navy Submarine Academy (CN)"
+    ]
    }
   ],
   "nuclear": [
@@ -465,7 +468,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 66,
+    "cited": 67,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -483,7 +486,7 @@
     "title": "Adversary Simulation Design Frameworks for Proactive Cyber Defense in Complex Environments",
     "date": "2026-10-12",
     "url": "https://doi.org/10.56201/ijcsmt.vol.11.no12.2025.pg193.209",
-    "cited": 27,
+    "cited": 28,
     "authors": [
      "A. Dosunmu Adetomiwa"
     ],
@@ -550,7 +553,7 @@
      "Siksha O Anusandhan University (IN)",
      "Gauhati University (IN)",
      "Utkal University (IN)",
-     "Indian Institute of Technology Bhilai (IN)"
+     "Institute of Physics (PL)"
     ]
    }
   ],
