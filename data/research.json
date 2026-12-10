@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -31,25 +31,10 @@
     ]
    },
    {
-    "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
-    "date": "2026-11-25",
-    "url": "https://doi.org/10.1016/j.egyr.2026.109939",
-    "cited": 4,
-    "authors": [
-     "K. Nath",
-     "Bibekananda Nath",
-     "Ahmed Zubair"
-    ],
-    "institutions": [
-     "Chittagong University of Engineering & Technology (BD)",
-     "Bangladesh University of Engineering and Technology (BD)"
-    ]
-   },
-   {
     "title": "Coherent Phonon Motions and Ordered Vacancy Compound Mediated Quantum Path Interference in Cu-Poor CuIn x Ga (1 − x) Se 2 (CIGS) with Attosecond Transient Absorption",
     "date": "2026-11-30",
     "url": "https://doi.org/10.1103/btyv-jrrx",
-    "cited": 3,
+    "cited": 4,
     "authors": [
      "Hugo Laurell",
      "Jonah R. Adelman",
@@ -64,8 +49,40 @@
     ]
    },
    {
-    "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+    "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
     "date": "2026-11-25",
+    "url": "https://doi.org/10.1016/j.egyr.2026.109939",
+    "cited": 3,
+    "authors": [
+     "K. Nath",
+     "Bibekananda Nath",
+     "Ahmed Zubair"
+    ],
+    "institutions": [
+     "Chittagong University of Engineering & Technology (BD)",
+     "Bangladesh University of Engineering and Technology (BD)"
+    ]
+   },
+   {
+    "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
+    "date": "2026-10-27",
+    "url": "https://doi.org/10.1039/d6fd00030d",
+    "cited": 3,
+    "authors": [
+     "Diego Valero Garzón",
+     "Lauri Himanen",
+     "Luísa Andrade",
+     "Sascha Sadewasser"
+    ],
+    "institutions": [
+     "Universidade do Porto (PT)",
+     "International Iberian Nanotechnology Laboratory (PT)",
+     "Humboldt-Universität zu Berlin (DE)"
+    ]
+   },
+   {
+    "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+    "date": "2027-01-01",
     "url": "https://doi.org/10.1039/d6na00570e",
     "cited": 2,
     "authors": [
@@ -76,24 +93,6 @@
     "institutions": [
      "Bangladesh University of Engineering and Technology (BD)",
      "Chittagong University of Engineering & Technology (BD)"
-    ]
-   },
-   {
-    "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
-    "date": "2026-11-04",
-    "url": "https://doi.org/10.1038/s41586-026-11226-8",
-    "cited": 2,
-    "authors": [
-     "Zheng Fang",
-     "Zhijie Rao",
-     "Chongtao Liu",
-     "Lei Ding"
-    ],
-    "institutions": [
-     "Soochow University (CN)",
-     "Northwestern Polytechnical University (CN)",
-     "Hong Kong Polytechnic University (HK)",
-     "CNPC Tubular Goods Research Institute (China) (CN)"
     ]
    }
   ],
@@ -107,6 +106,24 @@
      "Mayokun Philips Adegbite"
     ],
     "institutions": []
+   },
+   {
+    "title": "Toward a roadmap for climate-relevant robotics research",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
+    "cited": 6,
+    "authors": [
+     "Alan Papalia",
+     "Charles Dawson",
+     "Laurentiu L. Anton",
+     "Norhan Bayomi"
+    ],
+    "institutions": [
+     "Northeastern University (US)",
+     "University of Michigan (US)",
+     "Massachusetts Institute of Technology (US)",
+     "Woods Hole Oceanographic Institution (US)"
+    ]
    },
    {
     "title": "Economic lifetime-aware wind farm control",
@@ -170,22 +187,6 @@
      "Information Technology University (PK)",
      "Gazi University (TR)"
     ]
-   },
-   {
-    "title": "Green Light for Change? Germany's Traffic Light Coalition and Energy Policy in Challenging Times",
-    "date": "2026-10-29",
-    "url": "https://doi.org/10.1080/09644008.2026.2750291",
-    "cited": 3,
-    "authors": [
-     "Christin Heinz-Fischer",
-     "Chantal Sullivan-Thomsett",
-     "Jale Tosun"
-    ],
-    "institutions": [
-     "Heidelberg University (DE)",
-     "University of East Anglia (GB)",
-     "University of Oslo (NO)"
-    ]
    }
   ],
   "storage": [
@@ -221,6 +222,24 @@
     ]
    },
    {
+    "title": "Synergistic graphene–MXene heterostructures for enhanced energy storage in supercapacitors",
+    "date": "2026-10-14",
+    "url": "https://doi.org/10.1039/d6ra07651c",
+    "cited": 3,
+    "authors": [
+     "Sakhi Ghulam Sarwar",
+     "Muhammad Ahsan Iqbal",
+     "Naveed Zafar Ali",
+     "Muhammad Arshad"
+    ],
+    "institutions": [
+     "Quaid-i-Azam University (PK)",
+     "Beijing Institute of Technology (CN)",
+     "University of the Punjab (PK)",
+     "Abdus Salam Centre for Physics (PK)"
+    ]
+   },
+   {
     "title": "Breaking Bottlenecks in Solid Electrolyte Discovery With Large Artificial Intelligence Models",
     "date": "2026-10-13",
     "url": "https://doi.org/10.1002/adma.75354",
@@ -236,24 +255,6 @@
      "Advanced Institute for Materials Research, Tohoku University (JP)",
      "National University of Singapore (SG)",
      "University at Buffalo, State University of New York (US)"
-    ]
-   },
-   {
-    "title": "Synergistic graphene–MXene heterostructures for enhanced energy storage in supercapacitors",
-    "date": "2026-10-14",
-    "url": "https://doi.org/10.1039/d6ra07651c",
-    "cited": 2,
-    "authors": [
-     "Sakhi Ghulam Sarwar",
-     "Muhammad Ahsan Iqbal",
-     "Naveed Zafar Ali",
-     "Muhammad Arshad"
-    ],
-    "institutions": [
-     "Quaid-i-Azam University (PK)",
-     "Beijing Institute of Technology (CN)",
-     "University of the Punjab (PK)",
-     "Abdus Salam Centre for Physics (PK)"
     ]
    },
    {
@@ -295,7 +296,7 @@
     "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1145/3803798",
-    "cited": 58,
+    "cited": 59,
     "authors": [
      "Sihyeong Park",
      "Sungryeol Jeon",
@@ -355,7 +356,12 @@
      "Philip Friedrich",
      "Kilian Roth"
     ],
-    "institutions": []
+    "institutions": [
+     "Leipzig University (DE)",
+     "University of Oxford (GB)",
+     "Charité – Universitätsmedizin Berlin (DE)",
+     "University Hospital Leipzig (DE)"
+    ]
    },
    {
     "title": "Advancing Sustainable Engineering Through Design and Simulation for Reliable, Long-Life Electric Vehicle Components",
@@ -431,35 +437,39 @@
     ]
    },
    {
-    "title": "Modeling Ostwald ripening dynamics in porous microstructures",
-    "date": "2026-11-09",
-    "url": "https://doi.org/10.1016/j.jcp.2026.115570",
+    "title": "Bubbles in highly porous media: Clogging and unclogging at constrictions",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1103/tmdj-qkg4",
     "cited": 2,
     "authors": [
-     "Md Zahidul Islam Laku",
-     "Mohammad Salehpour",
-     "Tian Lan",
-     "Benzhong Zhao"
+     "J. M. P. Beunen",
+     "T. Lappan",
+     "P. Malgaretti",
+     "O. Aouane"
     ],
     "institutions": [
-     "Pennsylvania State University (US)",
-     "McMaster University (CA)"
+     "Friedrich-Alexander-Universität Erlangen-Nürnberg (DE)",
+     "Helmholtz Institute Erlangen-Nürnberg (DE)",
+     "Helmholtz-Zentrum Dresden-Rossendorf (DE)",
+     "Technische Universität Dresden (DE)"
     ]
    },
    {
-    "title": "Engineering 1T‐MoS 2 ‐Integrated Bimetallic Sulfide Heterostructure on Nickel Foam for Enhanced Alkaline Water/Seawater Splitting",
-    "date": "2026-10-24",
-    "url": "https://doi.org/10.1002/rar2.70636",
+    "title": "Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.3390/su182312320",
     "cited": 2,
     "authors": [
-     "Zijian Zhao",
-     "Huiling Zhou",
-     "Yanxin Qiao",
-     "Chunfeng Meng"
+     "Seyed Mahmoud Sajjadi Mohammadabadi",
+     "Amir Ghasemkhani",
+     "Can Eyüpoğlu",
+     "Oktay Karakuş"
     ],
     "institutions": [
-     "Jiangsu University of Science and Technology (CN)",
-     "PLA Navy Submarine Academy (CN)"
+     "University of Nevada, Reno (US)",
+     "California State University, Long Beach (US)",
+     "Milli Savunma Üniversitesi (TR)",
+     "Cardiff University (GB)"
     ]
    }
   ],
@@ -496,7 +506,7 @@
     "title": "Exploring the sustainable scaling of AI dilemma: a projective study of corporations’ AI environmental impacts",
     "date": "2026-11-05",
     "url": "https://doi.org/10.1038/s41598-026-77711-2",
-    "cited": 25,
+    "cited": 27,
     "authors": [
      "Clément Desroches",
      "Martin Chauvin",
@@ -579,6 +589,24 @@
     "institutions": []
    },
    {
+    "title": "Recycling Control by Divertor Pumping in the Closed Helical Divertor of LHD",
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1007/s10894-026-00612-9",
+    "cited": 0,
+    "authors": [
+     "G. Motojima",
+     "S. Masuzaki",
+     "T. Morisaki",
+     "M. Shoji"
+    ],
+    "institutions": [
+     "National Institutes of Natural Sciences (JP)",
+     "The Graduate University for Advanced Studies, SOKENDAI (JP)",
+     "Hokkaido University (JP)",
+     "National Institute for Fusion Science (JP)"
+    ]
+   },
+   {
     "title": "Fusion of the Helical Universe: A Critical Reassessment of Conventional Thermonuclear Fusion Theory",
     "date": "2026-12-02",
     "url": "https://doi.org/10.14331/ijfps.2026.330189",
@@ -617,16 +645,6 @@
      "Istituto Nazionale di Fisica Nucleare, Sezione di Roma I (IT)",
      "Sapienza University of Rome (IT)"
     ]
-   },
-   {
-    "title": "Proof of Global Smoothness for the 3D Incompressible Navier–Stokes Equations: The Frohmanian Symplectic Tether Theorem (near-identical copy)",
-    "date": "2026-11-13",
-    "url": "https://doi.org/10.5281/zenodo.24190361",
-    "cited": 0,
-    "authors": [
-     "Benjamin Frohman"
-    ],
-    "institutions": []
    }
   ]
  }
