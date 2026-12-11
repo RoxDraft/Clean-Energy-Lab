@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -116,7 +116,7 @@
      "Alan Papalia",
      "Charles Dawson",
      "Laurentiu L. Anton",
-     "Norhan Bayomi"
+     "Norhan Magdy Bayomi"
     ],
     "institutions": [
      "Northeastern University (US)",
@@ -144,7 +144,7 @@
     "title": "Implementing Bow-tie analysis to assess the main concerns regarding biodiversity change in European Seas",
     "date": "2026-10-14",
     "url": "https://doi.org/10.3897/rio.12.e202204",
-    "cited": 5,
+    "cited": 4,
     "authors": [
      "Anita Franco",
      "Katie Smyth",
@@ -158,7 +158,7 @@
     "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
     "date": "2026-11-30",
     "url": "https://doi.org/10.5194/wes-11-4443-2026",
-    "cited": 4,
+    "cited": 3,
     "authors": [
      "Frauke Theuer",
      "Janna Kristina Seifert",
@@ -190,6 +190,24 @@
    }
   ],
   "storage": [
+   {
+    "title": "Breaking Bottlenecks in Solid Electrolyte Discovery With Large Artificial Intelligence Models",
+    "date": "2026-10-13",
+    "url": "https://doi.org/10.1002/adma.75354",
+    "cited": 4,
+    "authors": [
+     "Eric Jianfeng Cheng",
+     "Min Hong",
+     "Zhiquan Zeng",
+     "Chuanyu Liu"
+    ],
+    "institutions": [
+     "Tohoku University (JP)",
+     "Advanced Institute for Materials Research, Tohoku University (JP)",
+     "National University of Singapore (SG)",
+     "University at Buffalo, State University of New York (US)"
+    ]
+   },
    {
     "title": "Mixed-phase TiO 2 as an intrinsic polarization engine to amplify multi-level interfacial synergy for high-performance electromagnetic wave absorption",
     "date": "2026-11-03",
@@ -240,21 +258,21 @@
     ]
    },
    {
-    "title": "Breaking Bottlenecks in Solid Electrolyte Discovery With Large Artificial Intelligence Models",
-    "date": "2026-10-13",
-    "url": "https://doi.org/10.1002/adma.75354",
-    "cited": 3,
+    "title": "Linking Solvation Structure, Activity, and Electronic Structure to Electrochemical Stability in Lithium-ion Battery Electrolytes",
+    "date": "2026-11-20",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c00938",
+    "cited": 2,
     "authors": [
-     "Eric Jianfeng Cheng",
-     "Min Hong",
-     "Zhiquan Zeng",
-     "Chuanyu Liu"
+     "Conor M. E. Phelan",
+     "Arihant Bhandari",
+     "Jasper Singh",
+     "Michael W. Fraser"
     ],
     "institutions": [
-     "Tohoku University (JP)",
-     "Advanced Institute for Materials Research, Tohoku University (JP)",
-     "National University of Singapore (SG)",
-     "University at Buffalo, State University of New York (US)"
+     "University of Oxford (GB)",
+     "The Faraday Institution (GB)",
+     "University of Southampton (GB)",
+     "Indian Institute of Technology Delhi (IN)"
     ]
    },
    {
@@ -272,22 +290,6 @@
      "University of Tennessee System (US)",
      "University of Tennessee at Knoxville (US)",
      "Marshall Space Flight Center (US)"
-    ]
-   },
-   {
-    "title": "Computational Discovery of Cathode Materials for Rechargeable Aqueous Zinc-Ion Batteries",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1021/acs.chemmater.6c01593",
-    "cited": 1,
-    "authors": [
-     "Caio M. Miliante",
-     "Yuzhen Deng",
-     "Brian D. Adams",
-     "Drew Higgins"
-    ],
-    "institutions": [
-     "McMaster University (CA)",
-     "Salient Energy (Canada) (CA)"
     ]
    }
   ],
@@ -309,6 +311,21 @@
     ]
    },
    {
+    "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1111/jofi.70108",
+    "cited": 18,
+    "authors": [
+     "Sehoon Kim",
+     "Tao Li",
+     "Yanbin Wu"
+    ],
+    "institutions": [
+     "University of Florida (US)",
+     "European Corporate Governance Institute (BE)"
+    ]
+   },
+   {
     "title": "A comprehensive survey on green blockchain: Developing the next generation of energy efficient and sustainable blockchain systems",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1016/j.suscom.2026.101504",
@@ -319,6 +336,20 @@
     ],
     "institutions": [
      "Universidade da Coruña (ES)"
+    ]
+   },
+   {
+    "title": "Metropolis–Hastings with Scalable Subsampling",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1080/01621459.2026.2710382",
+    "cited": 11,
+    "authors": [
+     "Estevão B. Prado",
+     "Christopher Nemeth",
+     "Chris Sherlock"
+    ],
+    "institutions": [
+     "Lancaster University (GB)"
     ]
    },
    {
@@ -344,34 +375,6 @@
     "institutions": [
      "Purdue University West Lafayette (US)"
     ]
-   },
-   {
-    "title": "Self-organization of invasive breast cancer driven by the interplay of active and passive nematic dynamics",
-    "date": "2026-10-15",
-    "url": "https://doi.org/10.1103/z8gf-q6rh",
-    "cited": 8,
-    "authors": [
-     "Pablo Gottheil",
-     "Saraswat Bhattacharyya",
-     "Philip Friedrich",
-     "Kilian Roth"
-    ],
-    "institutions": [
-     "Leipzig University (DE)",
-     "University of Oxford (GB)",
-     "Charité – Universitätsmedizin Berlin (DE)",
-     "University Hospital Leipzig (DE)"
-    ]
-   },
-   {
-    "title": "Advancing Sustainable Engineering Through Design and Simulation for Reliable, Long-Life Electric Vehicle Components",
-    "date": "2026-10-12",
-    "url": "https://doi.org/10.56201/ijemt.vol.11.no1.2025.pg182.196",
-    "cited": 8,
-    "authors": [
-     "Chukwuemeka Chukwuka Ezeanochie"
-    ],
-    "institutions": []
    }
   ],
   "hydrogen": [
@@ -395,7 +398,7 @@
     "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1021/acscatal.6c05402",
-    "cited": 11,
+    "cited": 10,
     "authors": [
      "Andrew Jark-Wah Wong",
      "Barbara Sumić",
@@ -478,7 +481,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 67,
+    "cited": 68,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -518,6 +521,19 @@
     ]
    },
    {
+    "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
+    "date": "2026-11-18",
+    "url": "https://doi.org/10.1016/j.jcp.2026.115595",
+    "cited": 7,
+    "authors": [
+     "Junyi Wu",
+     "Guang Lin"
+    ],
+    "institutions": [
+     "Purdue University West Lafayette (US)"
+    ]
+   },
+   {
     "title": "Predictions of modular symmetry fixed points on neutrino masses, mixing, and leptogenesis",
     "date": "2026-12-01",
     "url": "https://doi.org/10.1103/dw9z-cn33",
@@ -533,19 +549,6 @@
      "Indian Institute of Science Education and Research Berhampur (IN)",
      "University of Coimbra (PT)",
      "Sichuan University (CN)"
-    ]
-   },
-   {
-    "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
-    "date": "2026-11-18",
-    "url": "https://doi.org/10.1016/j.jcp.2026.115595",
-    "cited": 6,
-    "authors": [
-     "Junyi Wu",
-     "Guang Lin"
-    ],
-    "institutions": [
-     "Purdue University West Lafayette (US)"
     ]
    },
    {
@@ -585,6 +588,16 @@
     "cited": 1,
     "authors": [
      "William Alexander Aldred"
+    ],
+    "institutions": []
+   },
+   {
+    "title": "Physics Constraints and Neutronic Limitations of the p-⁷Li Fusion Fuel Cycle",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.5281/zenodo.24990633",
+    "cited": 0,
+    "authors": [
+     "Boretti Alberto"
     ],
     "institutions": []
    },
@@ -631,19 +644,6 @@
      "Technische Universität Berlin (DE)",
      "German Institute for Economic Research (DE)",
      "Leuphana University of Lüneburg (DE)"
-    ]
-   },
-   {
-    "title": "Cooperation, Conflict and Constrained Convergence in European Fusion Research: An Oral History Perspective",
-    "date": "2026-11-27",
-    "url": "https://doi.org/10.1007/s00016-026-00361-4",
-    "cited": 0,
-    "authors": [
-     "Adele La Rana"
-    ],
-    "institutions": [
-     "Istituto Nazionale di Fisica Nucleare, Sezione di Roma I (IT)",
-     "Sapienza University of Rome (IT)"
     ]
    }
   ]
