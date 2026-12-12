@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -98,16 +98,6 @@
   ],
   "wind": [
    {
-    "title": "A Cyber Risk Quantification and Governance Architecture for Critical Infrastructure: From Posture Measurement to Executive Reporting",
-    "date": "2026-10-12",
-    "url": "https://doi.org/10.56201/ijcsmt.vol.11.no12.2025.pg232.293",
-    "cited": 20,
-    "authors": [
-     "Mayokun Philips Adegbite"
-    ],
-    "institutions": []
-   },
-   {
     "title": "Toward a roadmap for climate-relevant robotics research",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
@@ -187,6 +177,22 @@
      "Information Technology University (PK)",
      "Gazi University (TR)"
     ]
+   },
+   {
+    "title": "Green Light for Change? Germany's Traffic Light Coalition and Energy Policy in Challenging Times",
+    "date": "2026-10-29",
+    "url": "https://doi.org/10.1080/09644008.2026.2750291",
+    "cited": 3,
+    "authors": [
+     "Christin Heinz-Fischer",
+     "Chantal Sullivan-Thomsett",
+     "Jale Tosun"
+    ],
+    "institutions": [
+     "Heidelberg University (DE)",
+     "University of East Anglia (GB)",
+     "University of Oslo (NO)"
+    ]
    }
   ],
   "storage": [
@@ -258,6 +264,22 @@
     ]
    },
    {
+    "title": "Unveiling the energy storage potential of Janus YSSe, ZrSSe and NbSSe monolayers as anode materials for Mg–ion batteries: DFT and AIMD insights",
+    "date": "2026-11-24",
+    "url": "https://doi.org/10.1039/d6na00607h",
+    "cited": 2,
+    "authors": [
+     "Akash Kumer Paul",
+     "Siraj Ud Daula Shamim",
+     "M. Bellal Hossain",
+     "Md. Mahbubur Rahman Bhuiyan"
+    ],
+    "institutions": [
+     "Jahangirnagar University (BD)",
+     "Mawlana Bhashani Science and Technology University (BD)"
+    ]
+   },
+   {
     "title": "Linking Solvation Structure, Activity, and Electronic Structure to Electrochemical Stability in Lithium-ion Battery Electrolytes",
     "date": "2026-11-20",
     "url": "https://doi.org/10.1021/acs.chemmater.6c00938",
@@ -273,23 +295,6 @@
      "The Faraday Institution (GB)",
      "University of Southampton (GB)",
      "Indian Institute of Technology Delhi (IN)"
-    ]
-   },
-   {
-    "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
-    "date": "2027-01-01",
-    "url": "https://doi.org/10.1039/d6mr00059b",
-    "cited": 1,
-    "authors": [
-     "Tyler M. Roy",
-     "Emily A. Morgan",
-     "Sharon K. Gray",
-     "Russell Lee Leonard"
-    ],
-    "institutions": [
-     "University of Tennessee System (US)",
-     "University of Tennessee at Knoxville (US)",
-     "Marshall Space Flight Center (US)"
     ]
    }
   ],
@@ -496,16 +501,6 @@
     ]
    },
    {
-    "title": "Adversary Simulation Design Frameworks for Proactive Cyber Defense in Complex Environments",
-    "date": "2026-10-12",
-    "url": "https://doi.org/10.56201/ijcsmt.vol.11.no12.2025.pg193.209",
-    "cited": 28,
-    "authors": [
-     "A. Dosunmu Adetomiwa"
-    ],
-    "institutions": []
-   },
-   {
     "title": "Exploring the sustainable scaling of AI dilemma: a projective study of corporations’ AI environmental impacts",
     "date": "2026-11-05",
     "url": "https://doi.org/10.1038/s41598-026-77711-2",
@@ -567,6 +562,22 @@
      "Gauhati University (IN)",
      "Utkal University (IN)",
      "Institute of Physics (PL)"
+    ]
+   },
+   {
+    "title": "Toward full-cycle automation of closed-loop molecular discovery – a case study on JAK targets",
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.1039/d6dd00404k",
+    "cited": 5,
+    "authors": [
+     "Jannis Born",
+     "Carlo Baldassari",
+     "Doriela Grabocka",
+     "Antonio Cardinale"
+    ],
+    "institutions": [
+     "IBM Research - Zurich (CH)",
+     "NCCR Catalysis (CH)"
     ]
    }
   ],
