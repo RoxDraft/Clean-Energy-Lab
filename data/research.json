@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -131,20 +131,6 @@
     ]
    },
    {
-    "title": "Implementing Bow-tie analysis to assess the main concerns regarding biodiversity change in European Seas",
-    "date": "2026-10-14",
-    "url": "https://doi.org/10.3897/rio.12.e202204",
-    "cited": 4,
-    "authors": [
-     "Anita Franco",
-     "Katie Smyth",
-     "Michael Elliott"
-    ],
-    "institutions": [
-     "University of Hull (GB)"
-    ]
-   },
-   {
     "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
     "date": "2026-11-30",
     "url": "https://doi.org/10.5194/wes-11-4443-2026",
@@ -193,27 +179,27 @@
      "University of East Anglia (GB)",
      "University of Oslo (NO)"
     ]
+   },
+   {
+    "title": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.1038/s41559-026-03241-9",
+    "cited": 2,
+    "authors": [
+     "Andrew M. Rogers",
+     "Yimin Zhang",
+     "Andrew Pascal",
+     "Rachel Morgain"
+    ],
+    "institutions": [
+     "The University of Melbourne (AU)",
+     "Princeton University (US)",
+     "The University of Queensland (AU)",
+     "Griffith University (AU)"
+    ]
    }
   ],
   "storage": [
-   {
-    "title": "Breaking Bottlenecks in Solid Electrolyte Discovery With Large Artificial Intelligence Models",
-    "date": "2026-10-13",
-    "url": "https://doi.org/10.1002/adma.75354",
-    "cited": 4,
-    "authors": [
-     "Eric Jianfeng Cheng",
-     "Min Hong",
-     "Zhiquan Zeng",
-     "Chuanyu Liu"
-    ],
-    "institutions": [
-     "Tohoku University (JP)",
-     "Advanced Institute for Materials Research, Tohoku University (JP)",
-     "National University of Singapore (SG)",
-     "University at Buffalo, State University of New York (US)"
-    ]
-   },
    {
     "title": "Mixed-phase TiO 2 as an intrinsic polarization engine to amplify multi-level interfacial synergy for high-performance electromagnetic wave absorption",
     "date": "2026-11-03",
@@ -243,24 +229,6 @@
      "Sorbonne Université (FR)",
      "International Atomic Energy Agency (IT)",
      "California Institute of Technology (US)"
-    ]
-   },
-   {
-    "title": "Synergistic graphene–MXene heterostructures for enhanced energy storage in supercapacitors",
-    "date": "2026-10-14",
-    "url": "https://doi.org/10.1039/d6ra07651c",
-    "cited": 3,
-    "authors": [
-     "Sakhi Ghulam Sarwar",
-     "Muhammad Ahsan Iqbal",
-     "Naveed Zafar Ali",
-     "Muhammad Arshad"
-    ],
-    "institutions": [
-     "Quaid-i-Azam University (PK)",
-     "Beijing Institute of Technology (CN)",
-     "University of the Punjab (PK)",
-     "Abdus Salam Centre for Physics (PK)"
     ]
    },
    {
@@ -295,6 +263,39 @@
      "The Faraday Institution (GB)",
      "University of Southampton (GB)",
      "Indian Institute of Technology Delhi (IN)"
+    ]
+   },
+   {
+    "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6mr00059b",
+    "cited": 1,
+    "authors": [
+     "Tyler M. Roy",
+     "Emily A. Morgan",
+     "Sharon K. Gray",
+     "Russell Lee Leonard"
+    ],
+    "institutions": [
+     "University of Tennessee System (US)",
+     "University of Tennessee at Knoxville (US)",
+     "Marshall Space Flight Center (US)"
+    ]
+   },
+   {
+    "title": "Computational Discovery of Cathode Materials for Rechargeable Aqueous Zinc-Ion Batteries",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c01593",
+    "cited": 1,
+    "authors": [
+     "Caio M. Miliante",
+     "Yuzhen Deng",
+     "Brian D. Adams",
+     "Drew Higgins"
+    ],
+    "institutions": [
+     "McMaster University (CA)",
+     "Salient Energy (Canada) (CA)"
     ]
    }
   ],
@@ -486,7 +487,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 68,
+    "cited": 69,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -565,19 +566,18 @@
     ]
    },
    {
-    "title": "Toward full-cycle automation of closed-loop molecular discovery – a case study on JAK targets",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1039/d6dd00404k",
+    "title": "Radiative Neutrino Mass in a Nonholomorphic T′ Modular Invariant Model",
+    "date": "2026-12-12",
+    "url": "https://doi.org/10.1093/ptep/ptag209",
     "cited": 5,
     "authors": [
-     "Jannis Born",
-     "Carlo Baldassari",
-     "Doriela Grabocka",
-     "Antonio Cardinale"
+     "Mohamed Amin Loualidi",
+     "M. Miskaoui",
+     "Salah Nasri"
     ],
     "institutions": [
-     "IBM Research - Zurich (CH)",
-     "NCCR Catalysis (CH)"
+     "United Arab Emirates University (AE)",
+     "Mohammed V University (MA)"
     ]
    }
   ],
