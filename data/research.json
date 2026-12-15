@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -64,6 +64,24 @@
     ]
    },
    {
+    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
+    "date": "2026-10-31",
+    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
+    "cited": 3,
+    "authors": [
+     "Ainara Aguadero",
+     "Federico Baiutti",
+     "Mónica Burriel",
+     "Markus Kubicek"
+    ],
+    "institutions": [
+     "Consejo Superior de Investigaciones Científicas (ES)",
+     "Instituto de Ciencia de Materiales de Madrid (ES)",
+     "Imperial College London (GB)",
+     "Institut de Recerca en Energia de Catalunya (ES)"
+    ]
+   },
+   {
     "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
     "date": "2026-10-27",
     "url": "https://doi.org/10.1039/d6fd00030d",
@@ -78,21 +96,6 @@
      "Universidade do Porto (PT)",
      "International Iberian Nanotechnology Laboratory (PT)",
      "Humboldt-Universität zu Berlin (DE)"
-    ]
-   },
-   {
-    "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
-    "date": "2027-01-01",
-    "url": "https://doi.org/10.1039/d6na00570e",
-    "cited": 2,
-    "authors": [
-     "Arpan Sur",
-     "K. Nath",
-     "Ahmed Zubair"
-    ],
-    "institutions": [
-     "Bangladesh University of Engineering and Technology (BD)",
-     "Chittagong University of Engineering & Technology (BD)"
     ]
    }
   ],
@@ -214,6 +217,24 @@
     "institutions": []
    },
    {
+    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
+    "date": "2026-10-31",
+    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
+    "cited": 3,
+    "authors": [
+     "Ainara Aguadero",
+     "Federico Baiutti",
+     "Mónica Burriel",
+     "Markus Kubicek"
+    ],
+    "institutions": [
+     "Consejo Superior de Investigaciones Científicas (ES)",
+     "Instituto de Ciencia de Materiales de Madrid (ES)",
+     "Imperial College London (GB)",
+     "Institut de Recerca en Energia de Catalunya (ES)"
+    ]
+   },
+   {
     "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
     "date": "2026-10-22",
     "url": "https://doi.org/10.1021/acsomega.6c05538",
@@ -280,22 +301,6 @@
      "University of Tennessee System (US)",
      "University of Tennessee at Knoxville (US)",
      "Marshall Space Flight Center (US)"
-    ]
-   },
-   {
-    "title": "Computational Discovery of Cathode Materials for Rechargeable Aqueous Zinc-Ion Batteries",
-    "date": "2026-12-04",
-    "url": "https://doi.org/10.1021/acs.chemmater.6c01593",
-    "cited": 1,
-    "authors": [
-     "Caio M. Miliante",
-     "Yuzhen Deng",
-     "Brian D. Adams",
-     "Drew Higgins"
-    ],
-    "institutions": [
-     "McMaster University (CA)",
-     "Salient Energy (Canada) (CA)"
     ]
    }
   ],
@@ -416,20 +421,6 @@
     ]
    },
    {
-    "title": "Pt-Modified CoFe Alloy Electrode Enables Ampere-Level Coproduction of Acetate and Hydrogen",
-    "date": "2026-10-15",
-    "url": "https://doi.org/10.1021/acssuschemeng.6c08560",
-    "cited": 4,
-    "authors": [
-     "Cheng Lai",
-     "Khalfan Abrahman Khamis",
-     "Pengzuo Chen"
-    ],
-    "institutions": [
-     "Zhejiang Sci-Tech University (CN)"
-    ]
-   },
-   {
     "title": "A New Analytical Framework for Industrial Hydrogen Emissions Quantification: Validation and First Results",
     "date": "2026-11-23",
     "url": "https://doi.org/10.1021/acsestair.6c00217",
@@ -443,6 +434,24 @@
     "institutions": [
      "Equinor (Norway) (NO)",
      "University of Oslo (NO)"
+    ]
+   },
+   {
+    "title": "Structural Evolution and Strain—Reactivity Relationships in Dealloyed Nanoporous Cu for Electrochemical CO 2 and CO Reduction",
+    "date": "2026-12-13",
+    "url": "https://doi.org/10.1002/advs.79226",
+    "cited": 2,
+    "authors": [
+     "Yuxiang Zhou",
+     "Ayman Amr El-Zoka",
+     "Oliver Richard Waszkiewicz",
+     "B. Bowers"
+    ],
+    "institutions": [
+     "Imperial College London (GB)",
+     "Centre National de la Recherche Scientifique (FR)",
+     "Groupe de Physique des Matériaux (FR)",
+     "Université de Rouen Normandie (FR)"
     ]
    },
    {
@@ -517,6 +526,16 @@
     ]
    },
    {
+    "title": "A Unified Non-Equilibrium Field Theory of Chemistry Computing: Fock-Space Syntax Coupled to Response Fields and Control Geometry",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.17613/9ce7n-0e410",
+    "cited": 7,
+    "authors": [
+     "Wanhong HUANG"
+    ],
+    "institutions": []
+   },
+   {
     "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
     "date": "2026-11-18",
     "url": "https://doi.org/10.1016/j.jcp.2026.115595",
@@ -564,24 +583,22 @@
      "Utkal University (IN)",
      "Institute of Physics (PL)"
     ]
-   },
-   {
-    "title": "Radiative Neutrino Mass in a Nonholomorphic T′ Modular Invariant Model",
-    "date": "2026-12-12",
-    "url": "https://doi.org/10.1093/ptep/ptag209",
-    "cited": 5,
-    "authors": [
-     "Mohamed Amin Loualidi",
-     "M. Miskaoui",
-     "Salah Nasri"
-    ],
-    "institutions": [
-     "United Arab Emirates University (AE)",
-     "Mohammed V University (MA)"
-    ]
    }
   ],
   "fusion": [
+   {
+    "title": "On the relationship between plasma and tritium fuel cycle through matter injection and particle exhaust",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.1088/1741-4326/aece1c",
+    "cited": 2,
+    "authors": [
+     "Samuele Meschini",
+     "M. Moscheni"
+    ],
+    "institutions": [
+     "Politecnico di Torino (IT)"
+    ]
+   },
    {
     "title": "A Quasi-Isodynamic Stellarator Power Plant with Steady-State Energy Balance and a Helium-Ash Exhaust Budget",
     "date": "2026-11-12",
@@ -639,23 +656,6 @@
      "Jamal S. Shrair"
     ],
     "institutions": []
-   },
-   {
-    "title": "A stochastic assessment of projected future fusion power costs",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1016/j.isci.2026.118318",
-    "cited": 0,
-    "authors": [
-     "Stefania Böhnlein",
-     "Fanny Böse",
-     "Christian von Hirschhausen",
-     "Claudia Kemfert"
-    ],
-    "institutions": [
-     "Technische Universität Berlin (DE)",
-     "German Institute for Economic Research (DE)",
-     "Leuphana University of Lüneburg (DE)"
-    ]
    }
   ]
  }
