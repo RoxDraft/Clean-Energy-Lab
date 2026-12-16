@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -150,6 +150,20 @@
     ]
    },
    {
+    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
+    "date": "2026-11-16",
+    "url": "https://doi.org/10.3390/asi9110241",
+    "cited": 3,
+    "authors": [
+     "Eddie R Zhang",
+     "Omer Mermer",
+     "Ibrahim Demir"
+    ],
+    "institutions": [
+     "Tulane University (US)"
+    ]
+   },
+   {
     "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
     "date": "2026-11-09",
     "url": "https://doi.org/10.1007/s11128-026-05387-8",
@@ -181,24 +195,6 @@
      "Heidelberg University (DE)",
      "University of East Anglia (GB)",
      "University of Oslo (NO)"
-    ]
-   },
-   {
-    "title": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.1038/s41559-026-03241-9",
-    "cited": 2,
-    "authors": [
-     "Andrew M. Rogers",
-     "Yimin Zhang",
-     "Andrew Pascal",
-     "Rachel Morgain"
-    ],
-    "institutions": [
-     "The University of Melbourne (AU)",
-     "Princeton University (US)",
-     "The University of Queensland (AU)",
-     "Griffith University (AU)"
     ]
    }
   ],
@@ -253,6 +249,23 @@
     ]
    },
    {
+    "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1088/3050-287x/aec468",
+    "cited": 2,
+    "authors": [
+     "Tsz Wai Ko",
+     "Varinia Bernales",
+     "Alan Aspuru-Guzik"
+    ],
+    "institutions": [
+     "University of Toronto (CA)",
+     "Vector Institute (CA)",
+     "Acceleration Consortium (CA)",
+     "Canadian Institute for Advanced Research (CA)"
+    ]
+   },
+   {
     "title": "Unveiling the energy storage potential of Janus YSSe, ZrSSe and NbSSe monolayers as anode materials for Mg–ion batteries: DFT and AIMD insights",
     "date": "2026-11-24",
     "url": "https://doi.org/10.1039/d6na00607h",
@@ -284,23 +297,6 @@
      "The Faraday Institution (GB)",
      "University of Southampton (GB)",
      "Indian Institute of Technology Delhi (IN)"
-    ]
-   },
-   {
-    "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
-    "date": "2027-01-01",
-    "url": "https://doi.org/10.1039/d6mr00059b",
-    "cited": 1,
-    "authors": [
-     "Tyler M. Roy",
-     "Emily A. Morgan",
-     "Sharon K. Gray",
-     "Russell Lee Leonard"
-    ],
-    "institutions": [
-     "University of Tennessee System (US)",
-     "University of Tennessee at Knoxville (US)",
-     "Marshall Space Flight Center (US)"
     ]
    }
   ],
@@ -376,35 +372,25 @@
     ]
    },
    {
-    "title": "Optimization of Renewable Energy Systems Using Artificial Intelligence in Nigeria: A Focus on Generation and Distribution",
-    "date": "2026-10-16",
-    "url": "https://doi.org/10.56201/ijemt.vol.11.no4.2025.pg213.228",
-    "cited": 8,
+    "title": "Toward a roadmap for climate-relevant robotics research",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
+    "cited": 6,
     "authors": [
-     "Johnson Oluwatuyi Nelson"
+     "Alan Papalia",
+     "Charles Dawson",
+     "Laurentiu L. Anton",
+     "Norhan Magdy Bayomi"
     ],
     "institutions": [
-     "Purdue University West Lafayette (US)"
+     "Northeastern University (US)",
+     "University of Michigan (US)",
+     "Massachusetts Institute of Technology (US)",
+     "Woods Hole Oceanographic Institution (US)"
     ]
    }
   ],
   "hydrogen": [
-   {
-    "title": "Modeling membrane degradation in PEM electrolyzers with Physics-Informed Neural Networks",
-    "date": "2026-10-16",
-    "url": "https://doi.org/10.1016/j.egyai.2026.100930",
-    "cited": 17,
-    "authors": [
-     "Alejandro Polo-Molina",
-     "José Portela",
-     "Luis Alberto Herrero Rozas",
-     "Román Cicero González"
-    ],
-    "institutions": [
-     "Instituto de Investigación Tecnológica (ES)",
-     "Universidad Pontificia Comillas (ES)"
-    ]
-   },
    {
     "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
     "date": "2026-10-29",
@@ -489,6 +475,19 @@
      "Milli Savunma Üniversitesi (TR)",
      "Cardiff University (GB)"
     ]
+   },
+   {
+    "title": "Dual-anion synergistic protection of NiFe layered double hydroxide for durable alkaline seawater oxidation",
+    "date": "2026-11-13",
+    "url": "https://doi.org/10.26599/nr.2026.94908974",
+    "cited": 2,
+    "authors": [
+     "Zhengwei Cai",
+     "Zixiao Li",
+     "Yang Li",
+     "Wencong Xu"
+    ],
+    "institutions": []
    }
   ],
   "nuclear": [
@@ -587,19 +586,6 @@
   ],
   "fusion": [
    {
-    "title": "On the relationship between plasma and tritium fuel cycle through matter injection and particle exhaust",
-    "date": "2026-12-14",
-    "url": "https://doi.org/10.1088/1741-4326/aece1c",
-    "cited": 2,
-    "authors": [
-     "Samuele Meschini",
-     "M. Moscheni"
-    ],
-    "institutions": [
-     "Politecnico di Torino (IT)"
-    ]
-   },
-   {
     "title": "A Quasi-Isodynamic Stellarator Power Plant with Steady-State Energy Balance and a Helium-Ash Exhaust Budget",
     "date": "2026-11-12",
     "url": "https://doi.org/10.5281/zenodo.24159826",
@@ -618,6 +604,24 @@
      "William Alexander Aldred"
     ],
     "institutions": []
+   },
+   {
+    "title": "Spatial variation and properties of boron layers formed by glow-discharge boronization in ASDEX Upgrade and WEST in support of ITER",
+    "date": "2026-10-23",
+    "url": "https://doi.org/10.1016/j.nme.2026.102230",
+    "cited": 1,
+    "authors": [
+     "Sehoon An",
+     "Mathilde Diez",
+     "A. Gallo",
+     "Karl Krieger"
+    ],
+    "institutions": [
+     "Max Planck Institute for Plasma Physics (DE)",
+     "Commissariat à l'Énergie Atomique et aux Énergies Alternatives (FR)",
+     "CEA Cadarache (FR)",
+     "Institut de Recherche sur la Fusion par confinement Magnétique (FR)"
+    ]
    },
    {
     "title": "Physics Constraints and Neutronic Limitations of the p-⁷Li Fusion Fuel Cycle",
