@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -64,6 +64,24 @@
     ]
    },
    {
+    "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
+    "date": "2026-11-04",
+    "url": "https://doi.org/10.1038/s41586-026-11226-8",
+    "cited": 3,
+    "authors": [
+     "Zheng Fang",
+     "Zhijie Rao",
+     "Chongtao Liu",
+     "Lei Ding"
+    ],
+    "institutions": [
+     "Soochow University (CN)",
+     "Northwestern Polytechnical University (CN)",
+     "Hong Kong Polytechnic University (HK)",
+     "CNPC Tubular Goods Research Institute (China) (CN)"
+    ]
+   },
+   {
     "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
     "date": "2026-10-31",
     "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
@@ -79,23 +97,6 @@
      "Instituto de Ciencia de Materiales de Madrid (ES)",
      "Imperial College London (GB)",
      "Institut de Recerca en Energia de Catalunya (ES)"
-    ]
-   },
-   {
-    "title": "ML-guided screening of chalcogenide perovskites as solar energy materials",
-    "date": "2026-10-27",
-    "url": "https://doi.org/10.1039/d6fd00030d",
-    "cited": 3,
-    "authors": [
-     "Diego Valero Garzón",
-     "Lauri Himanen",
-     "Luísa Andrade",
-     "Sascha Sadewasser"
-    ],
-    "institutions": [
-     "Universidade do Porto (PT)",
-     "International Iberian Nanotechnology Laboratory (PT)",
-     "Humboldt-Universität zu Berlin (DE)"
     ]
    }
   ],
@@ -119,6 +120,21 @@
     ]
    },
    {
+    "title": "A stochastic uncertainty modeling framework for wind and solar power output under continuous anomalous weather considering variable dependence for integrated energy systems",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1007/s00477-026-03410-z",
+    "cited": 5,
+    "authors": [
+     "Deyi Shao",
+     "Hongru Li",
+     "Jingsheng Li",
+     "Yu Xia"
+    ],
+    "institutions": [
+     "Northeastern University (CN)"
+    ]
+   },
+   {
     "title": "Economic lifetime-aware wind farm control",
     "date": "2026-10-22",
     "url": "https://doi.org/10.5194/wes-11-3949-2026",
@@ -131,6 +147,20 @@
     ],
     "institutions": [
      "Technical University of Munich (DE)"
+    ]
+   },
+   {
+    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
+    "date": "2026-11-16",
+    "url": "https://doi.org/10.3390/asi9110241",
+    "cited": 4,
+    "authors": [
+     "Eddie R Zhang",
+     "Omer Mermer",
+     "Ibrahim Demir"
+    ],
+    "institutions": [
+     "Tulane University (US)"
     ]
    },
    {
@@ -150,20 +180,6 @@
     ]
    },
    {
-    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
-    "date": "2026-11-16",
-    "url": "https://doi.org/10.3390/asi9110241",
-    "cited": 3,
-    "authors": [
-     "Eddie R Zhang",
-     "Omer Mermer",
-     "Ibrahim Demir"
-    ],
-    "institutions": [
-     "Tulane University (US)"
-    ]
-   },
-   {
     "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
     "date": "2026-11-09",
     "url": "https://doi.org/10.1007/s11128-026-05387-8",
@@ -180,25 +196,27 @@
      "Information Technology University (PK)",
      "Gazi University (TR)"
     ]
-   },
-   {
-    "title": "Green Light for Change? Germany's Traffic Light Coalition and Energy Policy in Challenging Times",
-    "date": "2026-10-29",
-    "url": "https://doi.org/10.1080/09644008.2026.2750291",
-    "cited": 3,
-    "authors": [
-     "Christin Heinz-Fischer",
-     "Chantal Sullivan-Thomsett",
-     "Jale Tosun"
-    ],
-    "institutions": [
-     "Heidelberg University (DE)",
-     "University of East Anglia (GB)",
-     "University of Oslo (NO)"
-    ]
    }
   ],
   "storage": [
+   {
+    "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
+    "date": "2026-10-22",
+    "url": "https://doi.org/10.1021/acsomega.6c05538",
+    "cited": 4,
+    "authors": [
+     "Dongyu Chen",
+     "Théo Tacail",
+     "Yuki MARK",
+     "François Oberhänsli"
+    ],
+    "institutions": [
+     "International Atomic Energy Agency (AT)",
+     "Sorbonne Université (FR)",
+     "International Atomic Energy Agency (IT)",
+     "California Institute of Technology (US)"
+    ]
+   },
    {
     "title": "Mixed-phase TiO 2 as an intrinsic polarization engine to amplify multi-level interfacial synergy for high-performance electromagnetic wave absorption",
     "date": "2026-11-03",
@@ -228,24 +246,6 @@
      "Instituto de Ciencia de Materiales de Madrid (ES)",
      "Imperial College London (GB)",
      "Institut de Recerca en Energia de Catalunya (ES)"
-    ]
-   },
-   {
-    "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
-    "date": "2026-10-22",
-    "url": "https://doi.org/10.1021/acsomega.6c05538",
-    "cited": 3,
-    "authors": [
-     "Dongyu Chen",
-     "Théo Tacail",
-     "Yuki MARK",
-     "François Oberhänsli"
-    ],
-    "institutions": [
-     "International Atomic Energy Agency (AT)",
-     "Sorbonne Université (FR)",
-     "International Atomic Energy Agency (IT)",
-     "California Institute of Technology (US)"
     ]
    },
    {
@@ -336,13 +336,25 @@
     "title": "A comprehensive survey on green blockchain: Developing the next generation of energy efficient and sustainable blockchain systems",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1016/j.suscom.2026.101504",
-    "cited": 13,
+    "cited": 14,
     "authors": [
      "Tiago M. Fernández‐Caramés",
      "Paula Fraga‐Lamas"
     ],
     "institutions": [
      "Universidade da Coruña (ES)"
+    ]
+   },
+   {
+    "title": "Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.1007/s11222-026-11055-9",
+    "cited": 12,
+    "authors": [
+     "Jan-Ole Koslik"
+    ],
+    "institutions": [
+     "Bielefeld University (DE)"
     ]
    },
    {
@@ -360,33 +372,21 @@
     ]
    },
    {
-    "title": "Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood",
-    "date": "2026-11-30",
-    "url": "https://doi.org/10.1007/s11222-026-11055-9",
-    "cited": 11,
+    "title": "Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/z8gf-q6rh",
+    "cited": 9,
     "authors": [
-     "Jan-Ole Koslik"
+     "Pablo Gottheil",
+     "Saraswat Bhattacharyya",
+     "Philip Friedrich",
+     "Kilian Roth"
     ],
     "institutions": [
-     "Bielefeld University (DE)"
-    ]
-   },
-   {
-    "title": "Toward a roadmap for climate-relevant robotics research",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
-    "cited": 6,
-    "authors": [
-     "Alan Papalia",
-     "Charles Dawson",
-     "Laurentiu L. Anton",
-     "Norhan Magdy Bayomi"
-    ],
-    "institutions": [
-     "Northeastern University (US)",
-     "University of Michigan (US)",
-     "Massachusetts Institute of Technology (US)",
-     "Woods Hole Oceanographic Institution (US)"
+     "Leipzig University (DE)",
+     "University of Oxford (GB)",
+     "Charité – Universitätsmedizin Berlin (DE)",
+     "University Hospital Leipzig (DE)"
     ]
    }
   ],
