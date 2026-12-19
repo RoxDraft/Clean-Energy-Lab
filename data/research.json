@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -49,25 +49,10 @@
     ]
    },
    {
-    "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
-    "date": "2026-11-25",
-    "url": "https://doi.org/10.1016/j.egyr.2026.109939",
-    "cited": 3,
-    "authors": [
-     "K. Nath",
-     "Bibekananda Nath",
-     "Ahmed Zubair"
-    ],
-    "institutions": [
-     "Chittagong University of Engineering & Technology (BD)",
-     "Bangladesh University of Engineering and Technology (BD)"
-    ]
-   },
-   {
     "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
     "date": "2026-11-04",
     "url": "https://doi.org/10.1038/s41586-026-11226-8",
-    "cited": 3,
+    "cited": 4,
     "authors": [
      "Zheng Fang",
      "Zhijie Rao",
@@ -79,6 +64,21 @@
      "Northwestern Polytechnical University (CN)",
      "Hong Kong Polytechnic University (HK)",
      "CNPC Tubular Goods Research Institute (China) (CN)"
+    ]
+   },
+   {
+    "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
+    "date": "2026-11-25",
+    "url": "https://doi.org/10.1016/j.egyr.2026.109939",
+    "cited": 3,
+    "authors": [
+     "Kawshik Nath",
+     "Bibekananda Nath",
+     "Ahmed Zubair"
+    ],
+    "institutions": [
+     "Chittagong University of Engineering & Technology (BD)",
+     "Bangladesh University of Engineering and Technology (BD)"
     ]
    },
    {
@@ -101,6 +101,20 @@
    }
   ],
   "wind": [
+   {
+    "title": "Harnessing the wind: The impact of wind farm development on municipal finances",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1016/j.jpubeco.2026.105837",
+    "cited": 6,
+    "authors": [
+     "Claudia Serra-Sala"
+    ],
+    "institutions": [
+     "Barcelona School of Economics (ES)",
+     "Barcelona Institute of Economics (ES)",
+     "Universitat de Barcelona (ES)"
+    ]
+   },
    {
     "title": "Toward a roadmap for climate-relevant robotics research",
     "date": "2026-12-10",
@@ -143,7 +157,7 @@
      "Abhinav Anand",
      "Robert Braunbehrens",
      "Adrien Guilloré",
-     "Carlo L. Bottasso"
+     "Carlo Luigi Bottasso"
     ],
     "institutions": [
      "Technical University of Munich (DE)"
@@ -177,24 +191,6 @@
     "institutions": [
      "Carl von Ossietzky Universität Oldenburg (DE)",
      "ForWind Zentrum für Windenergieforschung (DE)"
-    ]
-   },
-   {
-    "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
-    "date": "2026-11-09",
-    "url": "https://doi.org/10.1007/s11128-026-05387-8",
-    "cited": 3,
-    "authors": [
-     "Batuhan Hangun",
-     "Önder Eyecioğlu",
-     "Mehar Ali",
-     "Oğuz Altun"
-    ],
-    "institutions": [
-     "Yıldız Technical University (TR)",
-     "Bolu Abant İzzet Baysal University (TR)",
-     "Information Technology University (PK)",
-     "Gazi University (TR)"
     ]
    }
   ],
@@ -400,10 +396,26 @@
      "Andrew Jark-Wah Wong",
      "Barbara Sumić",
      "Hendrik H. Heenen",
-     "Nicolas G. Hörmann"
+     "Nicolas Georg Hörmann"
     ],
     "institutions": [
      "Fritz Haber Institute of the Max Planck Society (DE)"
+    ]
+   },
+   {
+    "title": "Beyond Debye–Hückel: Quantifying Electrolyte Energetics in Concentrated Regimes",
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1021/jacs.6c22765",
+    "cited": 8,
+    "authors": [
+     "Hinata Koyamada",
+     "Norio Takenaka",
+     "Seongjae Ko",
+     "Atsushi Kitada"
+    ],
+    "institutions": [
+     "The University of Tokyo (JP)",
+     "Sungkyunkwan University (KR)"
     ]
    },
    {
@@ -431,7 +443,7 @@
      "Yuxiang Zhou",
      "Ayman Amr El-Zoka",
      "Oliver Richard Waszkiewicz",
-     "B. Bowers"
+     "Benjamin Bowers"
     ],
     "institutions": [
      "Imperial College London (GB)",
@@ -475,19 +487,6 @@
      "Milli Savunma Üniversitesi (TR)",
      "Cardiff University (GB)"
     ]
-   },
-   {
-    "title": "Dual-anion synergistic protection of NiFe layered double hydroxide for durable alkaline seawater oxidation",
-    "date": "2026-11-13",
-    "url": "https://doi.org/10.26599/nr.2026.94908974",
-    "cited": 2,
-    "authors": [
-     "Zhengwei Cai",
-     "Zixiao Li",
-     "Yang Li",
-     "Wencong Xu"
-    ],
-    "institutions": []
    }
   ],
   "nuclear": [
@@ -613,7 +612,7 @@
     "authors": [
      "Sehoon An",
      "Mathilde Diez",
-     "A. Gallo",
+     "Alberto Gallo",
      "Karl Krieger"
     ],
     "institutions": [
