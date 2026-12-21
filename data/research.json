@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -7,9 +7,11 @@
     "title": "Theoretical Analysis of Charge Transport and Recombination Losses in Thin Film Solar Cell Architectures",
     "date": "2026-12-02",
     "url": "https://doi.org/10.56201/ijemt.v10.no10.2024.pg147.170",
-    "cited": 15,
+    "cited": 16,
     "authors": [
-     "Solomon Atta"
+     "Solomon Atta",
+     "Emeka E. Onyishi",
+     "Stephen A. Appiah"
     ],
     "institutions": [
      "Youngstown State University (US)"
@@ -38,7 +40,7 @@
     "authors": [
      "Hugo Laurell",
      "Jonah R. Adelman",
-     "Elizaveta Yakovleva",
+     "Elizaveta Yakovleva Bengtson",
      "Carl Hägglund"
     ],
     "institutions": [
@@ -67,6 +69,24 @@
     ]
    },
    {
+    "title": "From Spectral Structure to Sensing Limits in Quantum Thermometry",
+    "date": "2026-12-11",
+    "url": "https://doi.org/10.3390/e28121377",
+    "cited": 3,
+    "authors": [
+     "Y. Aiache",
+     "Simone Cavazzoni",
+     "Abderrahim El Allati",
+     "Paolo Bordone"
+    ],
+    "institutions": [
+     "Abdelmalek Essaâdi University (MA)",
+     "University of Modena and Reggio Emilia (IT)",
+     "Istituto Nanoscienze (IT)",
+     "University of Milan (IT)"
+    ]
+   },
+   {
     "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
     "date": "2026-11-25",
     "url": "https://doi.org/10.1016/j.egyr.2026.109939",
@@ -80,42 +100,9 @@
      "Chittagong University of Engineering & Technology (BD)",
      "Bangladesh University of Engineering and Technology (BD)"
     ]
-   },
-   {
-    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
-    "date": "2026-10-31",
-    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
-    "cited": 3,
-    "authors": [
-     "Ainara Aguadero",
-     "Federico Baiutti",
-     "Mónica Burriel",
-     "Markus Kubicek"
-    ],
-    "institutions": [
-     "Consejo Superior de Investigaciones Científicas (ES)",
-     "Instituto de Ciencia de Materiales de Madrid (ES)",
-     "Imperial College London (GB)",
-     "Institut de Recerca en Energia de Catalunya (ES)"
-    ]
    }
   ],
   "wind": [
-   {
-    "title": "Strategic demand response to dynamic pricing: A lab experiment for the electricity market",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1016/j.socec.2026.102695",
-    "cited": 15,
-    "authors": [
-     "Ayse Tugba Atasoy",
-     "Marjolein J. W. Harmsen - van Hout",
-     "Reinhard Madlener"
-    ],
-    "institutions": [
-     "RWTH Aachen University (DE)",
-     "Norwegian University of Science and Technology (NO)"
-    ]
-   },
    {
     "title": "Harnessing the wind: The impact of wind farm development on municipal finances",
     "date": "2026-12-17",
@@ -125,9 +112,9 @@
      "Claudia Serra-Sala"
     ],
     "institutions": [
-     "Ifo Institute for Economic Research (DE)",
      "Universitat de Girona (ES)",
-     "Barcelona Institute of Economics (ES)"
+     "Barcelona Institute of Economics (ES)",
+     "CESifo (DE)"
     ]
    },
    {
@@ -146,6 +133,20 @@
      "University of Michigan (US)",
      "Massachusetts Institute of Technology (US)",
      "Woods Hole Oceanographic Institution (US)"
+    ]
+   },
+   {
+    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
+    "date": "2026-11-16",
+    "url": "https://doi.org/10.3390/asi9110241",
+    "cited": 6,
+    "authors": [
+     "Eddie R Zhang",
+     "Omer Mermer",
+     "Ibrahim Demir"
+    ],
+    "institutions": [
+     "Tulane University (US)"
     ]
    },
    {
@@ -179,17 +180,19 @@
     ]
    },
    {
-    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
-    "date": "2026-11-16",
-    "url": "https://doi.org/10.3390/asi9110241",
-    "cited": 5,
+    "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.5194/wes-11-4443-2026",
+    "cited": 3,
     "authors": [
-     "Eddie R Zhang",
-     "Omer Mermer",
-     "Ibrahim Demir"
+     "Frauke Theuer",
+     "Janna Kristina Seifert",
+     "Jörge Schneemann",
+     "Martin Kühn"
     ],
     "institutions": [
-     "Tulane University (US)"
+     "Carl von Ossietzky Universität Oldenburg (DE)",
+     "ForWind Zentrum für Windenergieforschung (DE)"
     ]
    }
   ],
@@ -210,6 +213,21 @@
      "Sorbonne Université (FR)",
      "International Atomic Energy Agency (IT)",
      "California Institute of Technology (US)"
+    ]
+   },
+   {
+    "title": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.64388/ire1726034",
+    "cited": 3,
+    "authors": [
+     "A S M Shoaib",
+     "Denesh Das",
+     "Shahriar Tasnim",
+     "Md Baharul Islam"
+    ],
+    "institutions": [
+     "Lamar University (US)"
     ]
    },
    {
@@ -269,22 +287,6 @@
      "Acceleration Consortium (CA)",
      "Canadian Institute for Advanced Research (CA)"
     ]
-   },
-   {
-    "title": "Unveiling the energy storage potential of Janus YSSe, ZrSSe and NbSSe monolayers as anode materials for Mg–ion batteries: DFT and AIMD insights",
-    "date": "2026-11-24",
-    "url": "https://doi.org/10.1039/d6na00607h",
-    "cited": 2,
-    "authors": [
-     "Akash Kumer Paul",
-     "Siraj Ud Daula Shamim",
-     "M. Bellal Hossain",
-     "Md. Mahbubur Rahman Bhuiyan"
-    ],
-    "institutions": [
-     "Jahangirnagar University (BD)",
-     "Mawlana Bhashani Science and Technology University (BD)"
-    ]
    }
   ],
   "geothermal": [
@@ -323,7 +325,7 @@
     "title": "A comprehensive survey on green blockchain: Developing the next generation of energy efficient and sustainable blockchain systems",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1016/j.suscom.2026.101504",
-    "cited": 14,
+    "cited": 15,
     "authors": [
      "Tiago M. Fernández‐Caramés",
      "Paula Fraga‐Lamas"
@@ -518,7 +520,7 @@
     "title": "Probing damping effects in neutrino oscillations with 207 days of JUNO data",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1007/jhep12(2026)134",
-    "cited": 7,
+    "cited": 8,
     "authors": [
      "Martina Beccaria",
      "Christoph Andreas Ternes"
@@ -533,7 +535,7 @@
     "title": "A Unified Non-Equilibrium Field Theory of Chemistry Computing: Fock-Space Syntax Coupled to Response Fields and Control Geometry",
     "date": "2026-12-07",
     "url": "https://doi.org/10.17613/9ce7n-0e410",
-    "cited": 7,
+    "cited": 8,
     "authors": [
      "Wanhong HUANG"
     ],
@@ -553,22 +555,14 @@
     ]
    },
    {
-    "title": "Predictions of modular symmetry fixed points on neutrino masses, mixing, and leptogenesis",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1103/dw9z-cn33",
+    "title": "Heterogeneous Computational Semantics in Chemistry Computing: Coupling Generative Syntax with Produced Physical Dynamics",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.17613/e9f8s-3yv40",
     "cited": 6,
     "authors": [
-     "Priya",
-     "B. C. Chauhan",
-     "Deepak Kumar",
-     "Takaaki Nomura"
+     "Wanhong HUANG"
     ],
-    "institutions": [
-     "Central University of Himachal Pradesh (IN)",
-     "Indian Institute of Science Education and Research Berhampur (IN)",
-     "University of Coimbra (PT)",
-     "Sichuan University (CN)"
-    ]
+    "institutions": []
    }
   ],
   "fusion": [
@@ -576,7 +570,7 @@
     "title": "Asymptotic scaling theory of electrostatic turbulent transport in magnetized fusion plasmas",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1103/fpqf-9yc4",
-    "cited": 10,
+    "cited": 11,
     "authors": [
      "Toby Adkins",
      "F. I. Parra",
