@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -150,21 +150,6 @@
     ]
    },
    {
-    "title": "Economic lifetime-aware wind farm control",
-    "date": "2026-10-22",
-    "url": "https://doi.org/10.5194/wes-11-3949-2026",
-    "cited": 6,
-    "authors": [
-     "Abhinav Anand",
-     "Robert Braunbehrens",
-     "Adrien Guilloré",
-     "Carlo Luigi Bottasso"
-    ],
-    "institutions": [
-     "Technical University of Munich (DE)"
-    ]
-   },
-   {
     "title": "A stochastic uncertainty modeling framework for wind and solar power output under continuous anomalous weather considering variable dependence for integrated energy systems",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1007/s00477-026-03410-z",
@@ -194,27 +179,27 @@
      "Carl von Ossietzky Universität Oldenburg (DE)",
      "ForWind Zentrum für Windenergieforschung (DE)"
     ]
+   },
+   {
+    "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
+    "date": "2026-11-09",
+    "url": "https://doi.org/10.1007/s11128-026-05387-8",
+    "cited": 3,
+    "authors": [
+     "Batuhan Hangun",
+     "Önder Eyecioğlu",
+     "Mehar Ali",
+     "Oğuz Altun"
+    ],
+    "institutions": [
+     "Yıldız Technical University (TR)",
+     "Bolu Abant İzzet Baysal University (TR)",
+     "Information Technology University (PK)",
+     "Gazi University (TR)"
+    ]
    }
   ],
   "storage": [
-   {
-    "title": "High Lithium Bioaccumulation and Depuration Rates in Marine Mussels (Mytilus edulis): An Isotopic Perspective",
-    "date": "2026-10-22",
-    "url": "https://doi.org/10.1021/acsomega.6c05538",
-    "cited": 4,
-    "authors": [
-     "Dongyu Chen",
-     "Théo Tacail",
-     "Yuki MARK",
-     "François Oberhänsli"
-    ],
-    "institutions": [
-     "International Atomic Energy Agency (AT)",
-     "Sorbonne Université (FR)",
-     "International Atomic Energy Agency (IT)",
-     "California Institute of Technology (US)"
-    ]
-   },
    {
     "title": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
     "date": "2026-12-02",
@@ -286,6 +271,22 @@
      "Vector Institute (CA)",
      "Acceleration Consortium (CA)",
      "Canadian Institute for Advanced Research (CA)"
+    ]
+   },
+   {
+    "title": "Unveiling the energy storage potential of Janus YSSe, ZrSSe and NbSSe monolayers as anode materials for Mg–ion batteries: DFT and AIMD insights",
+    "date": "2026-11-24",
+    "url": "https://doi.org/10.1039/d6na00607h",
+    "cited": 2,
+    "authors": [
+     "Akash Kumer Paul",
+     "Siraj Ud Daula Shamim",
+     "M. Bellal Hossain",
+     "Md. Mahbubur Rahman Bhuiyan"
+    ],
+    "institutions": [
+     "Jahangirnagar University (BD)",
+     "Mawlana Bhashani Science and Technology University (BD)"
     ]
    }
   ],
@@ -584,6 +585,19 @@
     ]
    },
    {
+    "title": "Cooperation, Conflict and Constrained Convergence in European Fusion Research: An Oral History Perspective",
+    "date": "2026-11-27",
+    "url": "https://doi.org/10.1007/s00016-026-00361-4",
+    "cited": 1,
+    "authors": [
+     "Adele La Rana"
+    ],
+    "institutions": [
+     "Istituto Nazionale di Fisica Nucleare, Sezione di Roma I (IT)",
+     "Sapienza University of Rome (IT)"
+    ]
+   },
+   {
     "title": "A Quasi-Isodynamic Stellarator Power Plant with Steady-State Energy Balance and a Helium-Ash Exhaust Budget",
     "date": "2026-11-12",
     "url": "https://doi.org/10.5281/zenodo.24159826",
@@ -625,24 +639,6 @@
     ],
     "institutions": [
      "Eindhoven University of Technology (NL)"
-    ]
-   },
-   {
-    "title": "Spatial variation and properties of boron layers formed by glow-discharge boronization in ASDEX Upgrade and WEST in support of ITER",
-    "date": "2026-10-23",
-    "url": "https://doi.org/10.1016/j.nme.2026.102230",
-    "cited": 1,
-    "authors": [
-     "Sehoon An",
-     "Mathilde Diez",
-     "Alberto Gallo",
-     "Karl Krieger"
-    ],
-    "institutions": [
-     "Max Planck Institute for Plasma Physics (DE)",
-     "Commissariat à l'Énergie Atomique et aux Énergies Alternatives (FR)",
-     "CEA Cadarache (FR)",
-     "Institut de Recherche sur la Fusion par confinement Magnétique (FR)"
     ]
    }
   ]
