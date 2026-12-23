@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -104,6 +104,23 @@
   ],
   "wind": [
    {
+    "title": "A forward look on AI foundation models in computational fluid dynamics",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.1038/s42256-026-01342-5",
+    "cited": 24,
+    "authors": [
+     "Neil Ashton",
+     "Johannes Brandstetter",
+     "Siddhartha Mishra"
+    ],
+    "institutions": [
+     "Nvidia (United States) (US)",
+     "Johannes Kepler University of Linz (AT)",
+     "ETH Zurich (CH)",
+     "Seminar for Applied Mathematics (CH)"
+    ]
+   },
+   {
     "title": "Harnessing the wind: The impact of wind farm development on municipal finances",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jpubeco.2026.105837",
@@ -179,24 +196,6 @@
      "Carl von Ossietzky Universität Oldenburg (DE)",
      "ForWind Zentrum für Windenergieforschung (DE)"
     ]
-   },
-   {
-    "title": "Quantum neural networks for wind power prediction: a benchmark against classical machine learning models",
-    "date": "2026-11-09",
-    "url": "https://doi.org/10.1007/s11128-026-05387-8",
-    "cited": 3,
-    "authors": [
-     "Batuhan Hangun",
-     "Önder Eyecioğlu",
-     "Mehar Ali",
-     "Oğuz Altun"
-    ],
-    "institutions": [
-     "Yıldız Technical University (TR)",
-     "Bolu Abant İzzet Baysal University (TR)",
-     "Information Technology University (PK)",
-     "Gazi University (TR)"
-    ]
    }
   ],
   "storage": [
@@ -257,6 +256,16 @@
     ]
    },
    {
+    "title": "One electron, many pictures. Schrödinger waves, phase space, maximal-entropy walks, Bohmian and stochastic paths, electron choreographies and clocks: what each computes and when to use it",
+    "date": "2026-12-19",
+    "url": "https://doi.org/10.5281/zenodo.25417265",
+    "cited": 2,
+    "authors": [
+     "Jarek Duda"
+    ],
+    "institutions": []
+   },
+   {
     "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
     "date": "2026-12-01",
     "url": "https://doi.org/10.1088/3050-287x/aec468",
@@ -271,22 +280,6 @@
      "Vector Institute (CA)",
      "Acceleration Consortium (CA)",
      "Canadian Institute for Advanced Research (CA)"
-    ]
-   },
-   {
-    "title": "Unveiling the energy storage potential of Janus YSSe, ZrSSe and NbSSe monolayers as anode materials for Mg–ion batteries: DFT and AIMD insights",
-    "date": "2026-11-24",
-    "url": "https://doi.org/10.1039/d6na00607h",
-    "cited": 2,
-    "authors": [
-     "Akash Kumer Paul",
-     "Siraj Ud Daula Shamim",
-     "M. Bellal Hossain",
-     "Md. Mahbubur Rahman Bhuiyan"
-    ],
-    "institutions": [
-     "Jahangirnagar University (BD)",
-     "Mawlana Bhashani Science and Technology University (BD)"
     ]
    }
   ],
@@ -385,7 +378,7 @@
     "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1021/acscatal.6c05402",
-    "cited": 10,
+    "cited": 11,
     "authors": [
      "Andrew Jark-Wah Wong",
      "Barbara Sumić",
@@ -429,6 +422,19 @@
     ]
    },
    {
+    "title": "An emerging carbon allotrope: Graphyne—From diverse structures, controllable synthesis, and systematic characterizations to multifunctional applications",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.26599/nre.2026.9120280",
+    "cited": 2,
+    "authors": [
+     "Zhaodi Huang",
+     "Mude Zhu",
+     "Yanan Meng",
+     "Wenqing Liu"
+    ],
+    "institutions": []
+   },
+   {
     "title": "Structural Evolution and Strain—Reactivity Relationships in Dealloyed Nanoporous Cu for Electrochemical CO 2 and CO Reduction",
     "date": "2026-12-13",
     "url": "https://doi.org/10.1002/advs.79226",
@@ -454,7 +460,7 @@
     "authors": [
      "J. M. P. Beunen",
      "T. Lappan",
-     "P. Malgaretti",
+     "Paolo Malgaretti",
      "O. Aouane"
     ],
     "institutions": [
@@ -463,24 +469,6 @@
      "Helmholtz-Zentrum Dresden-Rossendorf (DE)",
      "Technische Universität Dresden (DE)"
     ]
-   },
-   {
-    "title": "Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field",
-    "date": "2026-12-02",
-    "url": "https://doi.org/10.3390/su182312320",
-    "cited": 2,
-    "authors": [
-     "Seyed Mahmoud Sajjadi Mohammadabadi",
-     "Amir Ghasemkhani",
-     "Can Eyüpoğlu",
-     "Oktay Karakuş"
-    ],
-    "institutions": [
-     "University of Nevada, Reno (US)",
-     "California State University, Long Beach (US)",
-     "Milli Savunma Üniversitesi (TR)",
-     "Cardiff University (GB)"
-    ]
    }
   ],
   "nuclear": [
@@ -488,7 +476,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 70,
+    "cited": 71,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
