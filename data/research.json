@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -33,6 +33,24 @@
     ]
    },
    {
+    "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
+    "date": "2026-11-04",
+    "url": "https://doi.org/10.1038/s41586-026-11226-8",
+    "cited": 5,
+    "authors": [
+     "Zheng Fang",
+     "Zhijie Rao",
+     "Chongtao Liu",
+     "Lei Ding"
+    ],
+    "institutions": [
+     "Soochow University (CN)",
+     "Northwestern Polytechnical University (CN)",
+     "Hong Kong Polytechnic University (HK)",
+     "CNPC Tubular Goods Research Institute (China) (CN)"
+    ]
+   },
+   {
     "title": "Coherent Phonon Motions and Ordered Vacancy Compound Mediated Quantum Path Interference in Cu-Poor CuIn x Ga (1 − x) Se 2 (CIGS) with Attosecond Transient Absorption",
     "date": "2026-11-30",
     "url": "https://doi.org/10.1103/btyv-jrrx",
@@ -51,30 +69,12 @@
     ]
    },
    {
-    "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
-    "date": "2026-11-04",
-    "url": "https://doi.org/10.1038/s41586-026-11226-8",
-    "cited": 4,
-    "authors": [
-     "Zheng Fang",
-     "Zhijie Rao",
-     "Chongtao Liu",
-     "Lei Ding"
-    ],
-    "institutions": [
-     "Soochow University (CN)",
-     "Northwestern Polytechnical University (CN)",
-     "Hong Kong Polytechnic University (HK)",
-     "CNPC Tubular Goods Research Institute (China) (CN)"
-    ]
-   },
-   {
     "title": "From Spectral Structure to Sensing Limits in Quantum Thermometry",
     "date": "2026-12-11",
     "url": "https://doi.org/10.3390/e28121377",
     "cited": 3,
     "authors": [
-     "Y. Aiache",
+     "Youssef Aiache",
      "Simone Cavazzoni",
      "Abderrahim El Allati",
      "Paolo Bordone"
@@ -116,8 +116,8 @@
     "institutions": [
      "Nvidia (United States) (US)",
      "Johannes Kepler University of Linz (AT)",
-     "ETH Zurich (CH)",
-     "Seminar for Applied Mathematics (CH)"
+     "Mistral AI (France) (FR)",
+     "ETH Zurich (CH)"
     ]
    },
    {
@@ -182,20 +182,16 @@
     ]
    },
    {
-    "title": "Enhancing minute-scale lidar-based power forecasts of offshore wind farms towards an operational use",
-    "date": "2026-11-30",
-    "url": "https://doi.org/10.5194/wes-11-4443-2026",
+    "title": "Influence of wind shear and veer on power, thrust, and induction of an actuator disk",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1103/qxck-7n6x",
     "cited": 3,
     "authors": [
-     "Frauke Theuer",
-     "Janna Kristina Seifert",
-     "Jörge Schneemann",
-     "Martin Kühn"
+     "Kirby S. Heck",
+     "Storm A. Mata",
+     "Michael F. Howland"
     ],
-    "institutions": [
-     "Carl von Ossietzky Universität Oldenburg (DE)",
-     "ForWind Zentrum für Windenergieforschung (DE)"
-    ]
+    "institutions": []
    }
   ],
   "storage": [
@@ -212,6 +208,23 @@
     ],
     "institutions": [
      "Lamar University (US)"
+    ]
+   },
+   {
+    "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1088/3050-287x/aec468",
+    "cited": 3,
+    "authors": [
+     "Tsz Wai Ko",
+     "Varinia Bernales",
+     "Alan Aspuru-Guzik"
+    ],
+    "institutions": [
+     "University of Toronto (CA)",
+     "Vector Institute (CA)",
+     "Acceleration Consortium (CA)",
+     "Canadian Institute for Advanced Research (CA)"
     ]
    },
    {
@@ -235,7 +248,9 @@
     "authors": [
      "Syed Muntasir Mamun"
     ],
-    "institutions": []
+    "institutions": [
+     "Ministry of Foreign Affairs, Dhaka (BD)"
+    ]
    },
    {
     "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
@@ -264,23 +279,6 @@
      "Jarek Duda"
     ],
     "institutions": []
-   },
-   {
-    "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1088/3050-287x/aec468",
-    "cited": 2,
-    "authors": [
-     "Tsz Wai Ko",
-     "Varinia Bernales",
-     "Alan Aspuru-Guzik"
-    ],
-    "institutions": [
-     "University of Toronto (CA)",
-     "Vector Institute (CA)",
-     "Acceleration Consortium (CA)",
-     "Canadian Institute for Advanced Research (CA)"
-    ]
    }
   ],
   "geothermal": [
@@ -355,22 +353,16 @@
     ]
    },
    {
-    "title": "Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics",
-    "date": "2026-12-16",
-    "url": "https://doi.org/10.1103/z8gf-q6rh",
-    "cited": 9,
+    "title": "Heavy-element paleodetectors for Higgsino dark matter",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1103/x7m4-shkq",
+    "cited": 10,
     "authors": [
-     "Pablo Gottheil",
-     "Saraswat Bhattacharyya",
-     "Philip Friedrich",
-     "Kilian Roth"
+     "Peter W. Graham",
+     "Harikrishnan Ramani",
+     "Samuel S. Y. Wong"
     ],
-    "institutions": [
-     "Leipzig University (DE)",
-     "University of Oxford (GB)",
-     "Charité – Universitätsmedizin Berlin (DE)",
-     "University Hospital Leipzig (DE)"
-    ]
+    "institutions": []
    }
   ],
   "hydrogen": [
