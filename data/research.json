@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -69,24 +69,6 @@
     ]
    },
    {
-    "title": "From Spectral Structure to Sensing Limits in Quantum Thermometry",
-    "date": "2026-12-11",
-    "url": "https://doi.org/10.3390/e28121377",
-    "cited": 3,
-    "authors": [
-     "Youssef Aiache",
-     "Simone Cavazzoni",
-     "Abderrahim El Allati",
-     "Paolo Bordone"
-    ],
-    "institutions": [
-     "Abdelmalek Essaâdi University (MA)",
-     "University of Modena and Reggio Emilia (IT)",
-     "Istituto Nanoscienze (IT)",
-     "University of Milan (IT)"
-    ]
-   },
-   {
     "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
     "date": "2026-11-25",
     "url": "https://doi.org/10.1016/j.egyr.2026.109939",
@@ -99,6 +81,24 @@
     "institutions": [
      "Chittagong University of Engineering & Technology (BD)",
      "Bangladesh University of Engineering and Technology (BD)"
+    ]
+   },
+   {
+    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
+    "date": "2026-10-31",
+    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
+    "cited": 3,
+    "authors": [
+     "Ainara Aguadero",
+     "Federico Baiutti",
+     "Mónica Burriel",
+     "Markus Kubicek"
+    ],
+    "institutions": [
+     "Consejo Superior de Investigaciones Científicas (ES)",
+     "Instituto de Ciencia de Materiales de Madrid (ES)",
+     "Imperial College London (GB)",
+     "Institut de Recerca en Energia de Catalunya (ES)"
     ]
    }
   ],
@@ -286,7 +286,7 @@
     "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1145/3803798",
-    "cited": 60,
+    "cited": 61,
     "authors": [
      "Sihyeong Park",
      "Sungryeol Jeon",
@@ -498,6 +498,23 @@
     ]
    },
    {
+    "title": "Sketch2Simulation: Automating flowsheet generation via multi‐agent large language models",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.1002/aic.70739",
+    "cited": 10,
+    "authors": [
+     "Abdullah Bahamdan",
+     "Emma Pajak",
+     "Kalpesh M. Patel",
+     "Rohit S. Patwardhan"
+    ],
+    "institutions": [
+     "Imperial College London (GB)",
+     "Saudi Aramco (Saudi Arabia) (SA)",
+     "Brigham Young University (US)"
+    ]
+   },
+   {
     "title": "Probing damping effects in neutrino oscillations with 207 days of JUNO data",
     "date": "2026-12-14",
     "url": "https://doi.org/10.1007/jhep12(2026)134",
@@ -534,16 +551,6 @@
     "institutions": [
      "Purdue University West Lafayette (US)"
     ]
-   },
-   {
-    "title": "Heterogeneous Computational Semantics in Chemistry Computing: Coupling Generative Syntax with Produced Physical Dynamics",
-    "date": "2026-12-07",
-    "url": "https://doi.org/10.17613/e9f8s-3yv40",
-    "cited": 6,
-    "authors": [
-     "Wanhong HUANG"
-    ],
-    "institutions": []
    }
   ],
   "fusion": [
@@ -610,16 +617,14 @@
     ]
    },
    {
-    "title": "The Non-Disruptive Thermo-Nuclear-Resonance Fusion Reactor (TNR-FR): Toroidal MASER-Tokamak Integration, Cavity-Coupled Electrodynamics, Intrinsic First-Wall Shielding, Active Disruption Control, and Low-Cost Brownfield Tokamak Retrofit Feasibility",
-    "date": "2026-10-25",
-    "url": "https://doi.org/10.5281/zenodo.23643810",
-    "cited": 1,
+    "title": "Nuclear Fusion Energy under HDQC",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.5281/zenodo.25566947",
+    "cited": 0,
     "authors": [
-     "Wim Vegt"
+     "Joakim Brochard"
     ],
-    "institutions": [
-     "Eindhoven University of Technology (NL)"
-    ]
+    "institutions": []
    }
   ]
  }
