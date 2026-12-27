@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -7,7 +7,7 @@
     "title": "Theoretical Analysis of Charge Transport and Recombination Losses in Thin Film Solar Cell Architectures",
     "date": "2026-12-02",
     "url": "https://doi.org/10.56201/ijemt.v10.no10.2024.pg147.170",
-    "cited": 16,
+    "cited": 17,
     "authors": [
      "Solomon Atta",
      "Emeka E. Onyishi",
@@ -121,6 +121,20 @@
     ]
    },
    {
+    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
+    "date": "2026-11-16",
+    "url": "https://doi.org/10.3390/asi9110241",
+    "cited": 7,
+    "authors": [
+     "Eddie R Zhang",
+     "Omer Mermer",
+     "Ibrahim Demir"
+    ],
+    "institutions": [
+     "Tulane University (US)"
+    ]
+   },
+   {
     "title": "Harnessing the wind: The impact of wind farm development on municipal finances",
     "date": "2026-12-17",
     "url": "https://doi.org/10.1016/j.jpubeco.2026.105837",
@@ -153,20 +167,6 @@
     ]
    },
    {
-    "title": "Predicting Traffic Accident Injury Severity Using Ensemble Machine Learning Models: Incident Level and Generalized Insights via Explainable AI",
-    "date": "2026-11-16",
-    "url": "https://doi.org/10.3390/asi9110241",
-    "cited": 6,
-    "authors": [
-     "Eddie R Zhang",
-     "Omer Mermer",
-     "Ibrahim Demir"
-    ],
-    "institutions": [
-     "Tulane University (US)"
-    ]
-   },
-   {
     "title": "A stochastic uncertainty modeling framework for wind and solar power output under continuous anomalous weather considering variable dependence for integrated energy systems",
     "date": "2026-12-16",
     "url": "https://doi.org/10.1007/s00477-026-03410-z",
@@ -195,6 +195,21 @@
    }
   ],
   "storage": [
+   {
+    "title": "Fe 2+ -crosslinked MXene fibers for multifunctional electronic textile",
+    "date": "2026-12-23",
+    "url": "https://doi.org/10.26599/nr.2026.94908426",
+    "cited": 5,
+    "authors": [
+     "Wenkun Fei",
+     "Xuejiao Wang",
+     "Chaoyang Miao",
+     "Jiahao Chen"
+    ],
+    "institutions": [
+     "Nanjing University of Posts and Telecommunications (CN)"
+    ]
+   },
    {
     "title": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
     "date": "2026-12-02",
@@ -269,16 +284,6 @@
      "Imperial College London (GB)",
      "Institut de Recerca en Energia de Catalunya (ES)"
     ]
-   },
-   {
-    "title": "One electron, many pictures. Schrödinger waves, phase space, maximal-entropy walks, Bohmian and stochastic paths, electron choreographies and clocks: what each computes and when to use it",
-    "date": "2026-12-19",
-    "url": "https://doi.org/10.5281/zenodo.25417265",
-    "cited": 2,
-    "authors": [
-     "Jarek Duda"
-    ],
-    "institutions": []
    }
   ],
   "geothermal": [
@@ -286,7 +291,7 @@
     "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
     "date": "2026-10-29",
     "url": "https://doi.org/10.1145/3803798",
-    "cited": 61,
+    "cited": 62,
     "authors": [
      "Sihyeong Park",
      "Sungryeol Jeon",
@@ -414,6 +419,19 @@
     ]
    },
    {
+    "title": "Polyoxometalates for oxygen evolution electrocatalysis: From molecular active motifs to interfacial regulators and practical electrolyzers",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.26599/nre.2026.9120283",
+    "cited": 2,
+    "authors": [
+     "Xiangyu Liu",
+     "Lirong Zhang",
+     "Jiaran Fu",
+     "Peishan Xiao"
+    ],
+    "institutions": []
+   },
+   {
     "title": "An emerging carbon allotrope: Graphyne—From diverse structures, controllable synthesis, and systematic characterizations to multifunctional applications",
     "date": "2026-12-21",
     "url": "https://doi.org/10.26599/nre.2026.9120280",
@@ -442,24 +460,6 @@
      "Centre National de la Recherche Scientifique (FR)",
      "Groupe de Physique des Matériaux (FR)",
      "Université de Rouen Normandie (FR)"
-    ]
-   },
-   {
-    "title": "Bubbles in highly porous media: Clogging and unclogging at constrictions",
-    "date": "2026-12-09",
-    "url": "https://doi.org/10.1103/tmdj-qkg4",
-    "cited": 2,
-    "authors": [
-     "J. M. P. Beunen",
-     "T. Lappan",
-     "Paolo Malgaretti",
-     "O. Aouane"
-    ],
-    "institutions": [
-     "Friedrich-Alexander-Universität Erlangen-Nürnberg (DE)",
-     "Helmholtz Institute Erlangen-Nürnberg (DE)",
-     "Helmholtz-Zentrum Dresden-Rossendorf (DE)",
-     "Technische Universität Dresden (DE)"
     ]
    }
   ],
