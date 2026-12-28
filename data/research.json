@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -211,6 +211,16 @@
     ]
    },
    {
+    "title": "One electron, many pictures. Schrödinger waves, phase space, maximal-entropy walks, Bohmian and stochastic paths, electron choreographies and clocks: what each computes and when to use it",
+    "date": "2026-12-19",
+    "url": "https://doi.org/10.5281/zenodo.25417265",
+    "cited": 3,
+    "authors": [
+     "Jarek Duda"
+    ],
+    "institutions": []
+   },
+   {
     "title": "Explainable Machine Learning for Battery Health Prediction and Early Fault Diagnosis in Renewable Energy Storage Systems",
     "date": "2026-12-02",
     "url": "https://doi.org/10.64388/ire1726034",
@@ -265,24 +275,6 @@
     ],
     "institutions": [
      "Ministry of Foreign Affairs, Dhaka (BD)"
-    ]
-   },
-   {
-    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
-    "date": "2026-10-31",
-    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
-    "cited": 3,
-    "authors": [
-     "Ainara Aguadero",
-     "Federico Baiutti",
-     "Mónica Burriel",
-     "Markus Kubicek"
-    ],
-    "institutions": [
-     "Consejo Superior de Investigaciones Científicas (ES)",
-     "Instituto de Ciencia de Materiales de Madrid (ES)",
-     "Imperial College London (GB)",
-     "Institut de Recerca en Energia de Catalunya (ES)"
     ]
    }
   ],
