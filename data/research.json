@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -182,14 +182,14 @@
     ]
    },
    {
-    "title": "Influence of wind shear and veer on power, thrust, and induction of an actuator disk",
-    "date": "2026-12-22",
-    "url": "https://doi.org/10.1103/qxck-7n6x",
-    "cited": 3,
+    "title": "Where a wind farm loses energy: a documentation-based model of 134 Sinovel SL1500/82 turbines on the open SDWPF data set — Modelica model, Kalman filter and weather-driven power forecast in preregistered blind tests",
+    "date": "2026-11-21",
+    "url": "https://doi.org/10.5281/zenodo.24413561",
+    "cited": 4,
     "authors": [
-     "Kirby S. Heck",
-     "Storm A. Mata",
-     "Michael F. Howland"
+     "V. Troshin",
+     "I. Komakhidze",
+     "A. Abakarov"
     ],
     "institutions": []
    }
@@ -280,22 +280,6 @@
   ],
   "geothermal": [
    {
-    "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
-    "date": "2026-10-29",
-    "url": "https://doi.org/10.1145/3803798",
-    "cited": 62,
-    "authors": [
-     "Sihyeong Park",
-     "Sungryeol Jeon",
-     "Chaelyn Lee",
-     "Seokhun Jeon"
-    ],
-    "institutions": [
-     "Korea Electronics Technology Institute (KR)",
-     "Jeonbuk National University (KR)"
-    ]
-   },
-   {
     "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
     "date": "2026-12-10",
     "url": "https://doi.org/10.1111/jofi.70108",
@@ -308,19 +292,6 @@
     "institutions": [
      "University of Florida (US)",
      "European Corporate Governance Institute (BE)"
-    ]
-   },
-   {
-    "title": "A comprehensive survey on green blockchain: Developing the next generation of energy efficient and sustainable blockchain systems",
-    "date": "2026-10-29",
-    "url": "https://doi.org/10.1016/j.suscom.2026.101504",
-    "cited": 15,
-    "authors": [
-     "Tiago M. Fernández‐Caramés",
-     "Paula Fraga‐Lamas"
-    ],
-    "institutions": [
-     "Universidade da Coruña (ES)"
     ]
    },
    {
@@ -360,24 +331,45 @@
      "Samuel S. Y. Wong"
     ],
     "institutions": []
+   },
+   {
+    "title": "Self-Organization of Invasive Breast Cancer Driven by the Interplay of Active and Passive Nematic Dynamics",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/z8gf-q6rh",
+    "cited": 10,
+    "authors": [
+     "Pablo Gottheil",
+     "Saraswat Bhattacharyya",
+     "Philip Friedrich",
+     "Kilian Roth"
+    ],
+    "institutions": [
+     "Leipzig University (DE)",
+     "University of Oxford (GB)",
+     "Charité – Universitätsmedizin Berlin (DE)",
+     "University Hospital Leipzig (DE)"
+    ]
+   },
+   {
+    "title": "Toward a roadmap for climate-relevant robotics research",
+    "date": "2026-12-10",
+    "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
+    "cited": 6,
+    "authors": [
+     "Alan Papalia",
+     "Charles Dawson",
+     "Laurentiu L. Anton",
+     "Norhan Magdy Bayomi"
+    ],
+    "institutions": [
+     "Northeastern University (US)",
+     "University of Michigan (US)",
+     "Massachusetts Institute of Technology (US)",
+     "Woods Hole Oceanographic Institution (US)"
+    ]
    }
   ],
   "hydrogen": [
-   {
-    "title": "Entropy–Enthalpy Compensation in Electrocatalytic Rates",
-    "date": "2026-10-29",
-    "url": "https://doi.org/10.1021/acscatal.6c05402",
-    "cited": 11,
-    "authors": [
-     "Andrew Jark-Wah Wong",
-     "Barbara Sumić",
-     "Hendrik H. Heenen",
-     "Nicolas Georg Hörmann"
-    ],
-    "institutions": [
-     "Fritz Haber Institute of the Max Planck Society (DE)"
-    ]
-   },
    {
     "title": "Beyond Debye–Hückel: Quantifying Electrolyte Energetics in Concentrated Regimes",
     "date": "2026-12-17",
@@ -398,7 +390,7 @@
     "title": "A New Analytical Framework for Industrial Hydrogen Emissions Quantification: Validation and First Results",
     "date": "2026-11-23",
     "url": "https://doi.org/10.1021/acsestair.6c00217",
-    "cited": 3,
+    "cited": 4,
     "authors": [
      "Malgven Roudot",
      "Felix M. Piel",
@@ -437,6 +429,18 @@
     "institutions": []
    },
    {
+    "title": "Hydrogen Maritime Applications and the Legislation on Smart Deployment",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.68957/ejeti-2026-106",
+    "cited": 2,
+    "authors": [
+     "Sofoklis Makridis"
+    ],
+    "institutions": [
+     "University of Patras (GR)"
+    ]
+   },
+   {
     "title": "Structural Evolution and Strain—Reactivity Relationships in Dealloyed Nanoporous Cu for Electrochemical CO 2 and CO Reduction",
     "date": "2026-12-13",
     "url": "https://doi.org/10.1002/advs.79226",
@@ -456,6 +460,23 @@
    }
   ],
   "nuclear": [
+   {
+    "title": "Health-Informed Computing: Estimating and Addressing the Public Health Impact of Datacenters",
+    "date": "2026-12-28",
+    "url": "https://doi.org/10.1145/3820785",
+    "cited": 77,
+    "authors": [
+     "Yu Han",
+     "Zhifeng Wu",
+     "Pengfei Li",
+     "Adam Wierman"
+    ],
+    "institutions": [
+     "University of California, Riverside (US)",
+     "Rochester Institute of Technology (US)",
+     "California Institute of Technology (US)"
+    ]
+   },
    {
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
@@ -493,7 +514,7 @@
     "title": "Sketch2Simulation: Automating flowsheet generation via multi‐agent large language models",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1002/aic.70739",
-    "cited": 10,
+    "cited": 11,
     "authors": [
      "Abdullah Bahamdan",
      "Emma Pajak",
@@ -505,6 +526,16 @@
      "Saudi Aramco (Saudi Arabia) (SA)",
      "Brigham Young University (US)"
     ]
+   },
+   {
+    "title": "A Unified Non-Equilibrium Field Theory of Chemistry Computing: Fock-Space Syntax Coupled to Response Fields and Control Geometry",
+    "date": "2026-12-07",
+    "url": "https://doi.org/10.17613/9ce7n-0e410",
+    "cited": 9,
+    "authors": [
+     "Wanhong HUANG"
+    ],
+    "institutions": []
    },
    {
     "title": "Probing damping effects in neutrino oscillations with 207 days of JUNO data",
@@ -519,29 +550,6 @@
      "Istituto Nazionale di Fisica Nucleare (IT)",
      "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali del Gran Sasso (IT)",
      "Gran Sasso Science Institute (IT)"
-    ]
-   },
-   {
-    "title": "A Unified Non-Equilibrium Field Theory of Chemistry Computing: Fock-Space Syntax Coupled to Response Fields and Control Geometry",
-    "date": "2026-12-07",
-    "url": "https://doi.org/10.17613/9ce7n-0e410",
-    "cited": 8,
-    "authors": [
-     "Wanhong HUANG"
-    ],
-    "institutions": []
-   },
-   {
-    "title": "PO-CKAN: Physics-informed deep operator Kolmogorov–Arnold networks with chunk-rational structure",
-    "date": "2026-11-18",
-    "url": "https://doi.org/10.1016/j.jcp.2026.115595",
-    "cited": 7,
-    "authors": [
-     "Junyi Wu",
-     "Guang Lin"
-    ],
-    "institutions": [
-     "Purdue University West Lafayette (US)"
     ]
    }
   ],
@@ -609,12 +617,12 @@
     ]
    },
    {
-    "title": "Nuclear Fusion Energy under HDQC",
-    "date": "2026-12-23",
-    "url": "https://doi.org/10.5281/zenodo.25566947",
+    "title": "Hamzah Grand Theory of Everything . Unification of All Sciences and their Equations Through the 1155-Dimensional Tensor via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).",
+    "date": "2026-12-26",
+    "url": "https://doi.org/10.5281/zenodo.25665137",
     "cited": 0,
     "authors": [
-     "Joakim Brochard"
+     "Shila Jalali"
     ],
     "institutions": []
    }
