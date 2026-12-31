@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -21,7 +21,7 @@
     "title": "Inverse Design of Inorganic Compounds with Generative AI",
     "date": "2026-11-13",
     "url": "https://doi.org/10.1021/jacs.6c18007",
-    "cited": 7,
+    "cited": 8,
     "authors": [
      "Hannes Kneiding",
      "Lucía Morán‐González",
@@ -36,7 +36,7 @@
     "title": "Conjugation-regulated self-assembled molecules for tandem solar cells",
     "date": "2026-11-04",
     "url": "https://doi.org/10.1038/s41586-026-11226-8",
-    "cited": 5,
+    "cited": 6,
     "authors": [
      "Zheng Fang",
      "Zhijie Rao",
@@ -84,21 +84,18 @@
     ]
    },
    {
-    "title": "Roadmap on advanced and real-time characterisation of solid state materials and devices for energy applications",
-    "date": "2026-10-31",
-    "url": "https://doi.org/10.1088/2515-7655/ae6a6e",
-    "cited": 3,
+    "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+    "date": "2027-01-01",
+    "url": "https://doi.org/10.1039/d6na00570e",
+    "cited": 2,
     "authors": [
-     "Ainara Aguadero",
-     "Federico Baiutti",
-     "Mónica Burriel",
-     "Markus Kubicek"
+     "Arpan Sur",
+     "Kawshik Nath",
+     "Ahmed Zubair"
     ],
     "institutions": [
-     "Consejo Superior de Investigaciones Científicas (ES)",
-     "Instituto de Ciencia de Materiales de Madrid (ES)",
-     "Imperial College London (GB)",
-     "Institut de Recerca en Energia de Catalunya (ES)"
+     "Bangladesh University of Engineering and Technology (BD)",
+     "Chittagong University of Engineering & Technology (BD)"
     ]
    }
   ],
@@ -211,6 +208,49 @@
     ]
    },
    {
+    "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1088/3050-287x/aec468",
+    "cited": 4,
+    "authors": [
+     "Tsz Wai Ko",
+     "Varinia Bernales",
+     "Alan Aspuru-Guzik"
+    ],
+    "institutions": [
+     "University of Toronto (CA)",
+     "Vector Institute (CA)",
+     "Acceleration Consortium (CA)",
+     "Canadian Institute for Advanced Research (CA)"
+    ]
+   },
+   {
+    "title": "Mixed-phase TiO 2 as an intrinsic polarization engine to amplify multi-level interfacial synergy for high-performance electromagnetic wave absorption",
+    "date": "2026-11-03",
+    "url": "https://doi.org/10.26599/nr.2026.94909063",
+    "cited": 4,
+    "authors": [
+     "Yuhan Wu",
+     "Xiaopeng Li",
+     "Siyu Huzhang",
+     "Juhua Luo"
+    ],
+    "institutions": []
+   },
+   {
+    "title": "Architecting Na 3 V 2 (PO 4) 3 microflower cathodes with NaF-rich interfaces for ultrafast and ultrastable sodium-ion storage",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.26599/nr.2026.94909173",
+    "cited": 3,
+    "authors": [
+     "Ren Huang",
+     "Guowei Zhang",
+     "Xiaolei Wu",
+     "Dong Yan"
+    ],
+    "institutions": []
+   },
+   {
     "title": "One electron, many pictures. Schrödinger waves, phase space, maximal-entropy walks, Bohmian and stochastic paths, electron choreographies and clocks: what each computes and when to use it",
     "date": "2026-12-19",
     "url": "https://doi.org/10.5281/zenodo.25417265",
@@ -233,48 +273,6 @@
     ],
     "institutions": [
      "Lamar University (US)"
-    ]
-   },
-   {
-    "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
-    "date": "2026-12-01",
-    "url": "https://doi.org/10.1088/3050-287x/aec468",
-    "cited": 3,
-    "authors": [
-     "Tsz Wai Ko",
-     "Varinia Bernales",
-     "Alan Aspuru-Guzik"
-    ],
-    "institutions": [
-     "University of Toronto (CA)",
-     "Vector Institute (CA)",
-     "Acceleration Consortium (CA)",
-     "Canadian Institute for Advanced Research (CA)"
-    ]
-   },
-   {
-    "title": "Mixed-phase TiO 2 as an intrinsic polarization engine to amplify multi-level interfacial synergy for high-performance electromagnetic wave absorption",
-    "date": "2026-11-03",
-    "url": "https://doi.org/10.26599/nr.2026.94909063",
-    "cited": 3,
-    "authors": [
-     "Yuhan Wu",
-     "Xiaopeng Li",
-     "Siyu Huzhang",
-     "Juhua Luo"
-    ],
-    "institutions": []
-   },
-   {
-    "title": "Technology as Power (Volume II): Substrate Mechanics, Topological Governance, and the Architecture of Agentic Sovereignty",
-    "date": "2026-11-01",
-    "url": "https://doi.org/10.5281/zenodo.23845784",
-    "cited": 3,
-    "authors": [
-     "Syed Muntasir Mamun"
-    ],
-    "institutions": [
-     "Ministry of Foreign Affairs, Dhaka (BD)"
     ]
    }
   ],
@@ -351,21 +349,21 @@
     ]
    },
    {
-    "title": "Toward a roadmap for climate-relevant robotics research",
-    "date": "2026-12-10",
-    "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
-    "cited": 6,
+    "title": "Coupled AtmospHere Interior ModeL Intercomparison (CHILI). I. Evolutionary Modelling—Primordial Magma Oceans of Earth and Venus",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.3847/psj/aec929",
+    "cited": 8,
     "authors": [
-     "Alan Papalia",
-     "Charles Dawson",
-     "Laurentiu L. Anton",
-     "Norhan Magdy Bayomi"
+     "Harrison Nicholls",
+     "Joshua Krissansen‐Totton",
+     "Lichtenberg Tim",
+     "Laura Schaefer"
     ],
     "institutions": [
-     "Northeastern University (US)",
-     "University of Michigan (US)",
-     "Massachusetts Institute of Technology (US)",
-     "Woods Hole Oceanographic Institution (US)"
+     "University of Cambridge (GB)",
+     "University of Washington (US)",
+     "University of Groningen (NL)",
+     "Stanford University (US)"
     ]
    }
   ],
@@ -403,6 +401,50 @@
     ]
    },
    {
+    "title": "Multi-Scale Computational Fluid Dynamics (CFD) and Reduced-Order Modeling (ROM) of Metal Membrane Modules for Blue Hydrogen Production and Carbon Capture, Utilization, and Storage (CCUS)",
+    "date": "2026-11-19",
+    "url": "https://doi.org/10.3390/pr14223725",
+    "cited": 3,
+    "authors": [
+     "Osama A. Marzouk"
+    ],
+    "institutions": [
+     "Al-Buraimi University College (OM)",
+     "University of Buraimi (OM)"
+    ]
+   },
+   {
+    "title": "Decarbonizing aviation and maritime transport: Comparative assessment of clean fuel pathways, life cycle greenhouse gas performance, and deployment strategies",
+    "date": "2026-11-07",
+    "url": "https://doi.org/10.1016/j.adapen.2026.100318",
+    "cited": 3,
+    "authors": [
+     "Malik Sajawal Akhtar",
+     "Diego Moya",
+     "Muhammad Abdul Qyyum",
+     "Haris Ishaq"
+    ],
+    "institutions": [
+     "Pukyong National University (KR)",
+     "Imperial College London (GB)",
+     "Sultan Qaboos University (OM)",
+     "King Fahd University of Petroleum and Minerals (SA)"
+    ]
+   },
+   {
+    "title": "Chamber Pressure as a Decision-Making Design Metric in Bi-propellant Rocket Systems (and Overview of an Omani-Argentinian Collaborative Program in Space Applications)",
+    "date": "2026-11-05",
+    "url": "https://doi.org/10.1922/comdem.v3i6s.19048",
+    "cited": 3,
+    "authors": [
+     "Osama A. Marzouk"
+    ],
+    "institutions": [
+     "Al-Buraimi University College (OM)",
+     "University of Buraimi (OM)"
+    ]
+   },
+   {
     "title": "Polyoxometalates for oxygen evolution electrocatalysis: From molecular active motifs to interfacial regulators and practical electrolyzers",
     "date": "2026-12-25",
     "url": "https://doi.org/10.26599/nre.2026.9120283",
@@ -414,49 +456,6 @@
      "Peishan Xiao"
     ],
     "institutions": []
-   },
-   {
-    "title": "An emerging carbon allotrope: Graphyne—From diverse structures, controllable synthesis, and systematic characterizations to multifunctional applications",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.26599/nre.2026.9120280",
-    "cited": 2,
-    "authors": [
-     "Zhaodi Huang",
-     "Mude Zhu",
-     "Yanan Meng",
-     "Wenqing Liu"
-    ],
-    "institutions": []
-   },
-   {
-    "title": "Hydrogen Maritime Applications and the Legislation on Smart Deployment",
-    "date": "2026-12-21",
-    "url": "https://doi.org/10.68957/ejeti-2026-106",
-    "cited": 2,
-    "authors": [
-     "Sofoklis Makridis"
-    ],
-    "institutions": [
-     "University of Patras (GR)"
-    ]
-   },
-   {
-    "title": "Structural Evolution and Strain—Reactivity Relationships in Dealloyed Nanoporous Cu for Electrochemical CO 2 and CO Reduction",
-    "date": "2026-12-13",
-    "url": "https://doi.org/10.1002/advs.79226",
-    "cited": 2,
-    "authors": [
-     "Yuxiang Zhou",
-     "Ayman Amr El-Zoka",
-     "Oliver Richard Waszkiewicz",
-     "Benjamin Bowers"
-    ],
-    "institutions": [
-     "Imperial College London (GB)",
-     "Centre National de la Recherche Scientifique (FR)",
-     "Groupe de Physique des Matériaux (FR)",
-     "Université de Rouen Normandie (FR)"
-    ]
    }
   ],
   "nuclear": [
@@ -481,7 +480,7 @@
     "title": "Differentiable Programming for Differential Equations: A Review",
     "date": "2026-11-12",
     "url": "https://doi.org/10.1137/24m1669062",
-    "cited": 71,
+    "cited": 72,
     "authors": [
      "Facundo Sapienza",
      "Jordi Bolíbar",
@@ -558,7 +557,7 @@
     "title": "Asymptotic scaling theory of electrostatic turbulent transport in magnetized fusion plasmas",
     "date": "2026-12-18",
     "url": "https://doi.org/10.1103/fpqf-9yc4",
-    "cited": 11,
+    "cited": 12,
     "authors": [
      "Toby Adkins",
      "F. I. Parra",
