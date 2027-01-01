@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -182,7 +182,7 @@
     "title": "Where a wind farm loses energy: a documentation-based model of 134 Sinovel SL1500/82 turbines on the open SDWPF data set — Modelica model, Kalman filter and weather-driven power forecast in preregistered blind tests",
     "date": "2026-11-21",
     "url": "https://doi.org/10.5281/zenodo.24413561",
-    "cited": 4,
+    "cited": 5,
     "authors": [
      "V. Troshin",
      "I. Komakhidze",
@@ -370,7 +370,7 @@
   "hydrogen": [
    {
     "title": "Beyond Debye–Hückel: Quantifying Electrolyte Energetics in Concentrated Regimes",
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "url": "https://doi.org/10.1021/jacs.6c22765",
     "cited": 8,
     "authors": [
@@ -399,6 +399,19 @@
      "Equinor (Norway) (NO)",
      "University of Oslo (NO)"
     ]
+   },
+   {
+    "title": "Polyoxometalates for oxygen evolution electrocatalysis: From molecular active motifs to interfacial regulators and practical electrolyzers",
+    "date": "2026-12-25",
+    "url": "https://doi.org/10.26599/nre.2026.9120283",
+    "cited": 3,
+    "authors": [
+     "Xiangyu Liu",
+     "Lirong Zhang",
+     "Jiaran Fu",
+     "Peishan Xiao"
+    ],
+    "institutions": []
    },
    {
     "title": "Multi-Scale Computational Fluid Dynamics (CFD) and Reduced-Order Modeling (ROM) of Metal Membrane Modules for Blue Hydrogen Production and Carbon Capture, Utilization, and Storage (CCUS)",
@@ -443,25 +456,12 @@
      "Al-Buraimi University College (OM)",
      "University of Buraimi (OM)"
     ]
-   },
-   {
-    "title": "Polyoxometalates for oxygen evolution electrocatalysis: From molecular active motifs to interfacial regulators and practical electrolyzers",
-    "date": "2026-12-25",
-    "url": "https://doi.org/10.26599/nre.2026.9120283",
-    "cited": 2,
-    "authors": [
-     "Xiangyu Liu",
-     "Lirong Zhang",
-     "Jiaran Fu",
-     "Peishan Xiao"
-    ],
-    "institutions": []
    }
   ],
   "nuclear": [
    {
     "title": "Health-Informed Computing: Estimating and Addressing the Public Health Impact of Datacenters",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "url": "https://doi.org/10.1145/3820785",
     "cited": 77,
     "authors": [
@@ -513,7 +513,7 @@
     "title": "Sketch2Simulation: Automating flowsheet generation via multi‐agent large language models",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1002/aic.70739",
-    "cited": 11,
+    "cited": 12,
     "authors": [
      "Abdullah Bahamdan",
      "Emma Pajak",
@@ -616,9 +616,9 @@
     ]
    },
    {
-    "title": "Hamzah Grand Theory of Everything . Unification of All Sciences and their Equations Through the 1155-Dimensional Tensor via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).",
-    "date": "2026-12-26",
-    "url": "https://doi.org/10.5281/zenodo.25665137",
+    "title": "Hamzah Information-Algorithmic Rewriting of Military and Warfare Armaments Production and Operational Use, and the Complete Demilitarization of Warmongering via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (3).",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.5281/zenodo.25755368",
     "cited": 0,
     "authors": [
      "Shila Jalali"
