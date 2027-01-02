@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "OpenAlex",
  "topics": {
   "solar": [
@@ -72,7 +72,7 @@
     "title": "Broadband and polarization-independent perovskite solar cells enabled by dielectric nanosphere-integrated hexagonal nanowires",
     "date": "2026-11-25",
     "url": "https://doi.org/10.1016/j.egyr.2026.109939",
-    "cited": 3,
+    "cited": 4,
     "authors": [
      "Kawshik Nath",
      "Bibekananda Nath",
@@ -208,6 +208,19 @@
     ]
    },
    {
+    "title": "Architecting Na 3 V 2 (PO 4) 3 microflower cathodes with NaF-rich interfaces for ultrafast and ultrastable sodium-ion storage",
+    "date": "2026-12-24",
+    "url": "https://doi.org/10.26599/nr.2026.94909173",
+    "cited": 4,
+    "authors": [
+     "Ren Huang",
+     "Guowei Zhang",
+     "Xiaolei Wu",
+     "Dong Yan"
+    ],
+    "institutions": []
+   },
+   {
     "title": "Foundational potentials for molecules and materials: a game changer in atomistic simulations?",
     "date": "2026-12-01",
     "url": "https://doi.org/10.1088/3050-287x/aec468",
@@ -234,19 +247,6 @@
      "Xiaopeng Li",
      "Siyu Huzhang",
      "Juhua Luo"
-    ],
-    "institutions": []
-   },
-   {
-    "title": "Architecting Na 3 V 2 (PO 4) 3 microflower cathodes with NaF-rich interfaces for ultrafast and ultrastable sodium-ion storage",
-    "date": "2026-12-24",
-    "url": "https://doi.org/10.26599/nr.2026.94909173",
-    "cited": 3,
-    "authors": [
-     "Ren Huang",
-     "Guowei Zhang",
-     "Xiaolei Wu",
-     "Dong Yan"
     ],
     "institutions": []
    },
@@ -463,7 +463,7 @@
     "title": "Health-Informed Computing: Estimating and Addressing the Public Health Impact of Datacenters",
     "date": "2026-12-29",
     "url": "https://doi.org/10.1145/3820785",
-    "cited": 77,
+    "cited": 79,
     "authors": [
      "Yu Han",
      "Zhifeng Wu",
@@ -513,7 +513,7 @@
     "title": "Sketch2Simulation: Automating flowsheet generation via multi‐agent large language models",
     "date": "2026-12-22",
     "url": "https://doi.org/10.1002/aic.70739",
-    "cited": 12,
+    "cited": 13,
     "authors": [
      "Abdullah Bahamdan",
      "Emma Pajak",
